@@ -1,0 +1,700 @@
+{
+  "run_id": "a3d183b60e99",
+  "status": "done",
+  "phase": "done",
+  "error": null,
+  "created_at": "2026-08-21T16:31:45.828644+00:00",
+  "config": {
+    "question_count": 3,
+    "seed": 13,
+    "model": "google/gemma-3n-E4B-it",
+    "parallel_n": 16,
+    "sequential_rounds": 4,
+    "checkpoints": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "max_tokens_per_call": 512,
+    "max_concurrency": 8,
+    "question_indices": [
+      530,
+      595,
+      380
+    ],
+    "estimated_api_calls": 60
+  },
+  "questions": [
+    {
+      "index": 0,
+      "gsm8k_index": 530,
+      "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. What is the total number of hours he has spent working out across the 8 weeks?",
+      "gold": 36.0,
+      "answer": "For 2 weeks, he spent 5 hours each for a total of 5*2 = <<5*2=10>>10 hours\nIn another week, he spent 6 hours; which gives a total of 10+6 = <<10+6=16>>16 hours\n2+1 = <<2+1=3>>3 weeks have been accounted for\nHe tracked 8 weeks so there are 8-3 = <<8-3=5>>5 weeks left\nHe spent 4 hours each week for 5 weeks for a total of 4*5 = <<4*5=20>>20 hours\nThe total across the 8 weeks is: 16+20 = <<16+20=36>>36 hours\n#### 36"
+    },
+    {
+      "index": 1,
+      "gsm8k_index": 595,
+      "question": "Jerry is twice as old as he was 5 years ago. How old will Jerry be in 3 years?",
+      "gold": 13.0,
+      "answer": "We know that Jerry's Age/2 = Jerry's Age - 5\nTherefore Jerry's Age = 2 Jerry's age - 10\nTherefore -Jerry's Age = - 10\nTherefore Jerry's Age = <<10=10>>10\nIn three years Jerry will be 13 because 10 + 3 = <<10+3=13>>13\n#### 13"
+    },
+    {
+      "index": 2,
+      "gsm8k_index": 380,
+      "question": "Karan borrowed $3,650 for five months at an interest rate of 10%. She has to pay an equal amount every month. How much does she have to pay per month?",
+      "gold": 803.0,
+      "answer": "Karan's interest is $3,650 \u00d7 0.1 = $<<3650*0.1=365>>365.\nIn total Karan has to pay $3650 + $365 = $<<3650+365=4015>>4015.\nEvery month she has to pay $4015 / 5 = $<<4015/5=803>>803.\n#### 803"
+    }
+  ],
+  "baselines": [
+    {
+      "index": 0,
+      "answer": 36.0,
+      "gold": 36.0,
+      "correct": true,
+      "tokens": 226,
+      "text": "Here's how we can solve this problem step-by-step:\n\n1. **Calculate the hours spent in the regular weeks:** Josh worked out 4 hours per week for 8 weeks - 2 weeks (the weeks with extra hours) - 1 week (the week with 6 hours) = 5 weeks.\n   So, he spent 4 hours/week * 5 weeks = 20 hours in the regular weeks.\n\n2. **Calculate the hours spent in the 5-hour weeks:** He spent 5 hours for two consecutive weeks, so that's 5 hours/week * 2 weeks = 10 hours.\n\n3. **Calculate the hours spent in the 6-hour week:** He spent 6 hours in one week, so that's 6 hours/week * 1 week = 6 hours.\n\n4. **Calculate the total hours:** Add up the hours from all the weeks: 20 hours + 10 hours + 6 hours = 36 hours.\n\nFinal Answer: 36"
+    },
+    {
+      "index": 1,
+      "answer": 13.0,
+      "gold": 13.0,
+      "correct": true,
+      "tokens": 200,
+      "text": "Let Jerry's current age be $J$.\n5 years ago, Jerry's age was $J - 5$.\nAccording to the problem, Jerry is twice as old as he was 5 years ago. So, we can write the equation:\n$J = 2(J - 5)$\nNow, we solve for $J$:\n$J = 2J - 10$\nSubtract $J$ from both sides:\n$0 = J - 10$\nAdd 10 to both sides:\n$J = 10$\nSo, Jerry's current age is 10 years old.\nWe want to find Jerry's age in 3 years. That will be $J + 3$.\n$J + 3 = 10 + 3 = 13$\nJerry will be 13 years old in 3 years.\n\nFinal Answer: 13"
+    },
+    {
+      "index": 2,
+      "answer": 855.0,
+      "gold": 803.0,
+      "correct": false,
+      "tokens": 229,
+      "text": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total interest:**\n   Interest = Principal * Rate * Time\n   Interest = $3650 * 0.10 * (5/12)  (Since it's 10% for 5 months out of 12)\n   Interest = $3650 * 0.10 * 0.4166666667\n   Interest = $150 * 0.4166666667\n   Interest \u2248 $625\n\n2. **Calculate the total amount to be repaid:**\n   Total Amount = Principal + Interest\n   Total Amount = $3650 + $625\n   Total Amount = $4275\n\n3. **Calculate the monthly payment:**\n   Monthly Payment = Total Amount / Number of Months\n   Monthly Payment = $4275 / 5\n   Monthly Payment = $855\n\nFinal Answer: 855"
+    }
+  ],
+  "parallel": [
+    {
+      "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. What is the total number of hours he has spent working out across the 8 weeks?",
+      "gold": 36.0,
+      "parallel_n1_correct": true,
+      "parallel_n1_tokens": 227,
+      "parallel_n1_vote": 36.0,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 840,
+      "parallel_n4_vote": 36.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1809,
+      "parallel_n8_vote": 36.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 3415,
+      "parallel_n16_vote": 36.0
+    },
+    {
+      "question": "Jerry is twice as old as he was 5 years ago. How old will Jerry be in 3 years?",
+      "gold": 13.0,
+      "parallel_n1_correct": true,
+      "parallel_n1_tokens": 170,
+      "parallel_n1_vote": 13.0,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 748,
+      "parallel_n4_vote": 13.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1478,
+      "parallel_n8_vote": 13.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 2918,
+      "parallel_n16_vote": 13.0
+    },
+    {
+      "question": "Karan borrowed $3,650 for five months at an interest rate of 10%. She has to pay an equal amount every month. How much does she have to pay per month?",
+      "gold": 803.0,
+      "parallel_n1_correct": false,
+      "parallel_n1_tokens": 305,
+      "parallel_n1_vote": 760.72,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 820,
+      "parallel_n4_vote": 803.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1732,
+      "parallel_n8_vote": 803.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 3768,
+      "parallel_n16_vote": 803.0
+    }
+  ],
+  "parallel_samples": [
+    [
+      {
+        "answer": 36.0,
+        "tokens": 227
+      },
+      {
+        "answer": 36.0,
+        "tokens": 229
+      },
+      {
+        "answer": 36.0,
+        "tokens": 197
+      },
+      {
+        "answer": 48.0,
+        "tokens": 187
+      },
+      {
+        "answer": 36.0,
+        "tokens": 286
+      },
+      {
+        "answer": 36.0,
+        "tokens": 223
+      },
+      {
+        "answer": 36.0,
+        "tokens": 227
+      },
+      {
+        "answer": 48.0,
+        "tokens": 233
+      },
+      {
+        "answer": 48.0,
+        "tokens": 187
+      },
+      {
+        "answer": 40.0,
+        "tokens": 219
+      },
+      {
+        "answer": 36.0,
+        "tokens": 194
+      },
+      {
+        "answer": 48.0,
+        "tokens": 172
+      },
+      {
+        "answer": 48.0,
+        "tokens": 182
+      },
+      {
+        "answer": 36.0,
+        "tokens": 227
+      },
+      {
+        "answer": 36.0,
+        "tokens": 235
+      },
+      {
+        "answer": 48.0,
+        "tokens": 190
+      }
+    ],
+    [
+      {
+        "answer": 13.0,
+        "tokens": 170
+      },
+      {
+        "answer": 13.0,
+        "tokens": 180
+      },
+      {
+        "answer": 13.0,
+        "tokens": 202
+      },
+      {
+        "answer": 13.0,
+        "tokens": 196
+      },
+      {
+        "answer": 13.0,
+        "tokens": 186
+      },
+      {
+        "answer": 13.0,
+        "tokens": 203
+      },
+      {
+        "answer": 13.0,
+        "tokens": 194
+      },
+      {
+        "answer": 13.0,
+        "tokens": 147
+      },
+      {
+        "answer": 13.0,
+        "tokens": 164
+      },
+      {
+        "answer": 13.0,
+        "tokens": 159
+      },
+      {
+        "answer": 13.0,
+        "tokens": 201
+      },
+      {
+        "answer": 13.0,
+        "tokens": 177
+      },
+      {
+        "answer": 13.0,
+        "tokens": 185
+      },
+      {
+        "answer": 13.0,
+        "tokens": 175
+      },
+      {
+        "answer": 13.0,
+        "tokens": 200
+      },
+      {
+        "answer": 13.0,
+        "tokens": 179
+      }
+    ],
+    [
+      {
+        "answer": 760.72,
+        "tokens": 305
+      },
+      {
+        "answer": 803.0,
+        "tokens": 172
+      },
+      {
+        "answer": 803.0,
+        "tokens": 176
+      },
+      {
+        "answer": 803.0,
+        "tokens": 167
+      },
+      {
+        "answer": 803.0,
+        "tokens": 167
+      },
+      {
+        "answer": 803.0,
+        "tokens": 165
+      },
+      {
+        "answer": 760.32,
+        "tokens": 323
+      },
+      {
+        "answer": 760.42,
+        "tokens": 257
+      },
+      {
+        "answer": 760.42,
+        "tokens": 254
+      },
+      {
+        "answer": 760.67,
+        "tokens": 220
+      },
+      {
+        "answer": 760.08,
+        "tokens": 270
+      },
+      {
+        "answer": 760.42,
+        "tokens": 259
+      },
+      {
+        "answer": 1035.0,
+        "tokens": 359
+      },
+      {
+        "answer": 803.0,
+        "tokens": 165
+      },
+      {
+        "answer": 760.72,
+        "tokens": 271
+      },
+      {
+        "answer": 855.1,
+        "tokens": 238
+      }
+    ]
+  ],
+  "sequential": [
+    [
+      {
+        "round": 1,
+        "answer": 36.0,
+        "tokens": 226,
+        "correct": true,
+        "text": "Here's how we can solve this problem step-by-step:\n\n1. **Calculate the hours spent in the regular weeks:** Josh worked out 4 hours per week for 8 weeks - 2 weeks (the weeks with extra hours) - 1 week (the week with 6 hours) = 5 weeks.\n   So, he spent 4 hours/week * 5 weeks = 20 hours in the regular weeks.\n\n2. **Calculate the hours spent in the 5-hour weeks:** He spent 5 hours for two consecutive weeks, so that's 5 hours/week * 2 weeks = 10 hours.\n\n3. **Calculate the hours spent in the 6-hour week:** He spent 6 hours in one week, so that's 6 hours/week * 1 week = 6 hours.\n\n4. **Calculate the total hours:** Add up the hours from all the weeks: 20 hours + 10 hours + 6 hours = 36 hours.\n\nFinal Answer: 36"
+      },
+      {
+        "round": 2,
+        "answer": 36.0,
+        "tokens": 442,
+        "correct": true,
+        "text": "My previous solution appears to be correct. Let's review the steps to ensure accuracy:\n\n1. **Regular weeks:** Josh worked out 4 hours/week for 8 weeks, except for some weeks. The number of regular weeks is 8 - 2 (5-hour weeks) - 1 (6-hour week) = 5 weeks.\n   Hours in regular weeks: 4 hours/week * 5 weeks = 20 hours.\n\n2. **5-hour weeks:** Two consecutive weeks with 5 hours each: 5 hours/week * 2 weeks = 10 hours.\n\n3. **6-hour week:** One week with 6 hours: 6 hours/week * 1 week = 6 hours.\n\n4. **Total hours:** 20 hours + 10 hours + 6 hours = 36 hours.\n\nThe reasoning is sound, and the arithmetic is accurate. The total number of hours is indeed 36.\n\nFinal Answer: 36"
+      },
+      {
+        "round": 3,
+        "answer": 36.0,
+        "tokens": 632,
+        "correct": true,
+        "text": "My previous solution was correct. I have reviewed the steps and calculations and found no errors. The problem states Josh worked out 4 hours every week *except* for some occasions. The \"some occasions\" are specifically defined as two consecutive 5-hour weeks and one 6-hour week.\n\n1. **Regular weeks:** 8 total weeks - 2 weeks (5 hours) - 1 week (6 hours) = 5 weeks at 4 hours/week.  This gives 5 * 4 = 20 hours.\n2. **5-hour weeks:** 2 weeks * 5 hours/week = 10 hours.\n3. **6-hour week:** 1 week * 6 hours/week = 6 hours.\n4. **Total hours:** 20 + 10 + 6 = 36 hours.\n\nFinal Answer: 36"
+      },
+      {
+        "round": 4,
+        "answer": 36.0,
+        "tokens": 848,
+        "correct": true,
+        "text": "My previous solution appears to be correct. Let's meticulously review the steps.\n\n1. **Regular weeks:** Josh worked out 4 hours per week for 8 weeks, except for specific weeks. The number of weeks with 4 hours is 8 - 2 (5-hour weeks) - 1 (6-hour week) = 5 weeks.\n   Hours in regular weeks: 4 hours/week * 5 weeks = 20 hours.\n\n2. **5-hour weeks:** Two consecutive weeks with 5 hours each: 5 hours/week * 2 weeks = 10 hours.\n\n3. **6-hour week:** One week with 6 hours: 6 hours/week * 1 week = 6 hours.\n\n4. **Total hours:** 20 hours + 10 hours + 6 hours = 36 hours.\n\nThe reasoning is clear, and the arithmetic is accurate. The total number of hours is 36.\n\nFinal Answer: 36"
+      }
+    ],
+    [
+      {
+        "round": 1,
+        "answer": 13.0,
+        "tokens": 200,
+        "correct": true,
+        "text": "Let Jerry's current age be $J$.\n5 years ago, Jerry's age was $J - 5$.\nAccording to the problem, Jerry is twice as old as he was 5 years ago. So, we can write the equation:\n$J = 2(J - 5)$\nNow, we solve for $J$:\n$J = 2J - 10$\nSubtract $J$ from both sides:\n$0 = J - 10$\nAdd 10 to both sides:\n$J = 10$\nSo, Jerry's current age is 10 years old.\nWe want to find Jerry's age in 3 years. That will be $J + 3$.\n$J + 3 = 10 + 3 = 13$\nJerry will be 13 years old in 3 years.\n\nFinal Answer: 13"
+      },
+      {
+        "round": 2,
+        "answer": 13.0,
+        "tokens": 368,
+        "correct": true,
+        "text": "The previous solution appears to be correct. Let's re-examine the problem and the steps.\n\nJerry is twice as old as he was 5 years ago.\nLet $J$ be Jerry's current age.\n5 years ago, Jerry was $J - 5$ years old.\nThe problem states that $J = 2(J - 5)$.\n$J = 2J - 10$\n$J - 2J = -10$\n$-J = -10$\n$J = 10$\nJerry's current age is 10.\nIn 3 years, Jerry will be $10 + 3 = 13$ years old.\n\nThe reasoning and arithmetic are correct.\n\nFinal Answer: 13"
+      },
+      {
+        "round": 3,
+        "answer": 13.0,
+        "tokens": 541,
+        "correct": true,
+        "text": "My previous solution was correct. Let's review the steps again to ensure there are no errors.\n\nLet $J$ be Jerry's current age.\nJerry is twice as old as he was 5 years ago. So, $J = 2(J - 5)$.\nExpanding the equation, we get $J = 2J - 10$.\nSubtracting $J$ from both sides gives $0 = J - 10$.\nAdding 10 to both sides gives $J = 10$.\nJerry's current age is 10 years old.\nIn 3 years, Jerry will be $10 + 3 = 13$ years old.\n\nThe reasoning is sound, and the arithmetic is accurate. The solution is correct.\n\nFinal Answer: 13"
+      },
+      {
+        "round": 4,
+        "answer": 13.0,
+        "tokens": 737,
+        "correct": true,
+        "text": "I apologize for the repeated confirmations. I am confident in my previous solution, but I will perform one final, very careful check.\n\nLet $J$ be Jerry's current age.\nFive years ago, Jerry was $J-5$ years old.\nThe problem states that Jerry's current age is twice his age five years ago. So, we have the equation:\n$J = 2(J-5)$\n$J = 2J - 10$\nSubtract $J$ from both sides:\n$0 = J - 10$\nAdd 10 to both sides:\n$J = 10$\nJerry's current age is 10.\nIn 3 years, Jerry will be $10 + 3 = 13$ years old.\n\nThe reasoning is correct, and the arithmetic is accurate. The solution is correct.\n\nFinal Answer: 13"
+      }
+    ],
+    [
+      {
+        "round": 1,
+        "answer": 855.0,
+        "tokens": 229,
+        "correct": false,
+        "text": "Here's how to solve the problem step-by-step:\n\n1. **Calculate the total interest:**\n   Interest = Principal * Rate * Time\n   Interest = $3650 * 0.10 * (5/12)  (Since it's 10% for 5 months out of 12)\n   Interest = $3650 * 0.10 * 0.4166666667\n   Interest = $150 * 0.4166666667\n   Interest \u2248 $625\n\n2. **Calculate the total amount to be repaid:**\n   Total Amount = Principal + Interest\n   Total Amount = $3650 + $625\n   Total Amount = $4275\n\n3. **Calculate the monthly payment:**\n   Monthly Payment = Total Amount / Number of Months\n   Monthly Payment = $4275 / 5\n   Monthly Payment = $855\n\nFinal Answer: 855"
+      },
+      {
+        "round": 2,
+        "answer": 760.42,
+        "tokens": 541,
+        "correct": false,
+        "text": "Let's re-examine the calculation. The interest is calculated on the principal for 5 months out of 12.\n\n1. **Calculate the total interest:**\n   Interest = Principal * Rate * Time\n   Interest = $3650 * 0.10 * (5/12)\n   Interest = $3650 * 0.10 * (5/12)\n   Interest = $365 * (5/12)\n   Interest = $1825 / 12\n   Interest \u2248 $152.0833\n\n2. **Calculate the total amount to be repaid:**\n   Total Amount = Principal + Interest\n   Total Amount = $3650 + $152.0833\n   Total Amount = $3802.0833\n\n3. **Calculate the monthly payment:**\n   Monthly Payment = Total Amount / Number of Months\n   Monthly Payment = $3802.0833 / 5\n   Monthly Payment = $760.4166666666667\n\nRounding to the nearest cent, the monthly payment is $760.42.\n\nMy previous calculation had an error in the interest calculation. I incorrectly calculated the interest as $625. The correct interest is approximately $152.08.\n\nFinal Answer: 760.42"
+      },
+      {
+        "round": 3,
+        "answer": 760.42,
+        "tokens": 887,
+        "correct": false,
+        "text": "Let's re-examine the calculation one more time. The interest is calculated on the principal for 5 months out of 12.\n\n1. **Calculate the total interest:**\n   Interest = Principal * Rate * Time\n   Interest = $3650 * 0.10 * (5/12)\n   Interest = $3650 * (1/10) * (5/12)\n   Interest = $365 * (5/12)\n   Interest = $1825 / 12\n   Interest = $152.083333...\n\n2. **Calculate the total amount to be repaid:**\n   Total Amount = Principal + Interest\n   Total Amount = $3650 + $152.083333...\n   Total Amount = $3802.083333...\n\n3. **Calculate the monthly payment:**\n   Monthly Payment = Total Amount / Number of Months\n   Monthly Payment = $3802.083333... / 5\n   Monthly Payment = $760.416666...\n\nRounding to the nearest cent, the monthly payment is $760.42.\n\nThe reasoning and arithmetic are correct. The interest is calculated as 10% of $3650 for 5/12 of a year. The total amount to be repaid is the principal plus the interest. The monthly payment is the total amount divided by the number of months.\n\nFinal Answer: 760.42"
+      },
+      {
+        "round": 4,
+        "answer": 760.42,
+        "tokens": 1184,
+        "correct": false,
+        "text": "Okay, let's do this one last time with extreme care.\n\n1. **Calculate the interest:**\n   Interest = Principal * Rate * Time\n   Interest = $3650 * 0.10 * (5/12)\n   Interest = $3650 * (1/10) * (5/12)\n   Interest = $365 * (5/12)\n   Interest = $1825 / 12\n   Interest = $152.083333...\n\n2. **Calculate the total amount to be repaid:**\n   Total Amount = Principal + Interest\n   Total Amount = $3650 + $152.083333...\n   Total Amount = $3802.083333...\n\n3. **Calculate the monthly payment:**\n   Monthly Payment = Total Amount / Number of Months\n   Monthly Payment = $3802.083333... / 5\n   Monthly Payment = $760.416666...\n\nRounding to the nearest cent, the monthly payment is $760.42.\n\nThe calculations appear correct. The interest is calculated correctly, the total amount is calculated correctly, and the monthly payment is calculated correctly.\n\nFinal Answer: 760.42"
+      }
+    ]
+  ],
+  "chart_data": {
+    "easy": {
+      "label": "Easy (baseline-correct)",
+      "n": 2,
+      "parallel": {
+        "checkpoints": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "x": [
+          198.5,
+          794.0,
+          1643.5,
+          3166.5
+        ],
+        "y": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "sequential": {
+        "checkpoints": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "x": [
+          213.0,
+          405.0,
+          586.5,
+          792.5
+        ],
+        "y": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "hard": {
+      "label": "Hard (baseline-wrong)",
+      "n": 1,
+      "parallel": {
+        "checkpoints": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "x": [
+          305.0,
+          820.0,
+          1732.0,
+          3768.0
+        ],
+        "y": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "sequential": {
+        "checkpoints": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "x": [
+          229.0,
+          541.0,
+          887.0,
+          1184.0
+        ],
+        "y": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "summary": {
+    "headline": "On the 1 question the model got wrong first time, parallel majority vote finished ahead of sequential self-revision \u2014 100% at N=16 vs. 0% at K=4. The crossover did not appear in this run.",
+    "notes": [
+      "Easy subset (n=2): parallel 100% at N=16 for ~3,166 tokens; sequential 100% at K=4 for ~792 tokens.",
+      "Hard subset (n=1): parallel 100% at N=16 for ~3,768 tokens; sequential 0% at K=4 for ~1,184 tokens.",
+      "The hard subset holds 1 question. One question moves the accuracy by 100 points, so treat the hard panel as an illustration of the method, not as evidence about the strategies.",
+      "The sequential curve starts at 100% on the easy panel and 0% on the hard panel by construction: K=1 is the baseline call, and the baseline is what defines the split. Only the movement after K=1 is evidence about revision."
+    ],
+    "easy": {
+      "n": 2,
+      "empty": false,
+      "parallel_final": {
+        "checkpoint": 16,
+        "accuracy": 1.0,
+        "tokens": 3166.5
+      },
+      "sequential_final": {
+        "checkpoint": 4,
+        "accuracy": 1.0,
+        "tokens": 792.5
+      },
+      "parallel_best": {
+        "checkpoint": 1,
+        "accuracy": 1.0,
+        "tokens": 198.5
+      },
+      "sequential_best": {
+        "checkpoint": 1,
+        "accuracy": 1.0,
+        "tokens": 213.0
+      },
+      "final_margin": 0.0,
+      "sequential_ahead_at_end": false,
+      "sequential_cheaper_at_equal_accuracy": false,
+      "sequential_improved_over_own_start": false,
+      "parallel_improved_over_own_start": false,
+      "small_subset": true
+    },
+    "hard": {
+      "n": 1,
+      "empty": false,
+      "parallel_final": {
+        "checkpoint": 16,
+        "accuracy": 1.0,
+        "tokens": 3768.0
+      },
+      "sequential_final": {
+        "checkpoint": 4,
+        "accuracy": 0.0,
+        "tokens": 1184.0
+      },
+      "parallel_best": {
+        "checkpoint": 4,
+        "accuracy": 1.0,
+        "tokens": 820.0
+      },
+      "sequential_best": {
+        "checkpoint": 1,
+        "accuracy": 0.0,
+        "tokens": 229.0
+      },
+      "final_margin": -1.0,
+      "sequential_ahead_at_end": false,
+      "sequential_cheaper_at_equal_accuracy": false,
+      "sequential_improved_over_own_start": false,
+      "parallel_improved_over_own_start": true,
+      "small_subset": true
+    }
+  },
+  "progress": {
+    "questions": 3,
+    "baselines_done": 3,
+    "parallel_samples_done": 48,
+    "parallel_samples_total": 48,
+    "parallel_questions_done": 3,
+    "sequential_rounds_done": 12,
+    "sequential_rounds_total": 12,
+    "easy_so_far": 2,
+    "hard_so_far": 1,
+    "api_calls_so_far": 60
+  },
+  "meta": {
+    "api_calls": 60,
+    "duration_s": 51.85,
+    "served_from_cache": false,
+    "origin_run_id": null,
+    "cache_key": "146eb5989c10bda72ebb91de2c8ebdb4"
+  },
+  "parallel_results": [
+    {
+      "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. What is the total number of hours he has spent working out across the 8 weeks?",
+      "gold": 36.0,
+      "parallel_n1_correct": true,
+      "parallel_n1_tokens": 227,
+      "parallel_n1_vote": 36.0,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 840,
+      "parallel_n4_vote": 36.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1809,
+      "parallel_n8_vote": 36.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 3415,
+      "parallel_n16_vote": 36.0
+    },
+    {
+      "question": "Jerry is twice as old as he was 5 years ago. How old will Jerry be in 3 years?",
+      "gold": 13.0,
+      "parallel_n1_correct": true,
+      "parallel_n1_tokens": 170,
+      "parallel_n1_vote": 13.0,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 748,
+      "parallel_n4_vote": 13.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1478,
+      "parallel_n8_vote": 13.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 2918,
+      "parallel_n16_vote": 13.0
+    },
+    {
+      "question": "Karan borrowed $3,650 for five months at an interest rate of 10%. She has to pay an equal amount every month. How much does she have to pay per month?",
+      "gold": 803.0,
+      "parallel_n1_correct": false,
+      "parallel_n1_tokens": 305,
+      "parallel_n1_vote": 760.72,
+      "parallel_n4_correct": true,
+      "parallel_n4_tokens": 820,
+      "parallel_n4_vote": 803.0,
+      "parallel_n8_correct": true,
+      "parallel_n8_tokens": 1732,
+      "parallel_n8_vote": 803.0,
+      "parallel_n16_correct": true,
+      "parallel_n16_tokens": 3768,
+      "parallel_n16_vote": 803.0
+    }
+  ],
+  "sequential_results": [
+    {
+      "question": "After tracking his workout routine for 8 weeks, Josh discovered that he had spent 4 hours working out every week except on some occasions. At one point, he spent 5 hours each for two consecutive weeks. Another time, he spent 6 hours in one week. What is the total number of hours he has spent working out across the 8 weeks?",
+      "gold": 36.0,
+      "sequential_k1_correct": true,
+      "sequential_k1_tokens": 226,
+      "sequential_k1_answer": 36.0,
+      "sequential_k2_correct": true,
+      "sequential_k2_tokens": 442,
+      "sequential_k2_answer": 36.0,
+      "sequential_k3_correct": true,
+      "sequential_k3_tokens": 632,
+      "sequential_k3_answer": 36.0,
+      "sequential_k4_correct": true,
+      "sequential_k4_tokens": 848,
+      "sequential_k4_answer": 36.0,
+      "easy": true
+    },
+    {
+      "question": "Jerry is twice as old as he was 5 years ago. How old will Jerry be in 3 years?",
+      "gold": 13.0,
+      "sequential_k1_correct": true,
+      "sequential_k1_tokens": 200,
+      "sequential_k1_answer": 13.0,
+      "sequential_k2_correct": true,
+      "sequential_k2_tokens": 368,
+      "sequential_k2_answer": 13.0,
+      "sequential_k3_correct": true,
+      "sequential_k3_tokens": 541,
+      "sequential_k3_answer": 13.0,
+      "sequential_k4_correct": true,
+      "sequential_k4_tokens": 737,
+      "sequential_k4_answer": 13.0,
+      "easy": true
+    },
+    {
+      "question": "Karan borrowed $3,650 for five months at an interest rate of 10%. She has to pay an equal amount every month. How much does she have to pay per month?",
+      "gold": 803.0,
+      "sequential_k1_correct": false,
+      "sequential_k1_tokens": 229,
+      "sequential_k1_answer": 855.0,
+      "sequential_k2_correct": false,
+      "sequential_k2_tokens": 541,
+      "sequential_k2_answer": 760.42,
+      "sequential_k3_correct": false,
+      "sequential_k3_tokens": 887,
+      "sequential_k3_answer": 760.42,
+      "sequential_k4_correct": false,
+      "sequential_k4_tokens": 1184,
+      "sequential_k4_answer": 760.42,
+      "easy": false
+    }
+  ]
+}

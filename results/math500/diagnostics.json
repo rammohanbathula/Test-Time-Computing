@@ -1,0 +1,699 @@
+{
+  "label_errors": {
+    "1309": {
+      "dataset_label": 2280.0,
+      "correct": 2180.0
+    }
+  },
+  "models": {
+    "openai/gpt-oss-120b": {
+      "run_key": "0164cd7a6ebf252e20145caea461d4de",
+      "token_cap": 8192,
+      "truncation": {
+        "hard": 5,
+        "cut_off": 1,
+        "finished_wrong": 4,
+        "finished_wrong_ids": [
+          94,
+          477,
+          240,
+          18
+        ],
+        "easy_cut_off": 7,
+        "hard_samples": {
+          "at_cap": 3,
+          "samples": 80
+        },
+        "easy_samples": {
+          "at_cap": 0,
+          "samples": 1520
+        },
+        "revision_rescues": {
+          "2": {
+            "rescued": 0,
+            "from_cut_off": 0,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          },
+          "4": {
+            "rescued": 1,
+            "from_cut_off": 1,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          },
+          "8": {
+            "rescued": 1,
+            "from_cut_off": 1,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          },
+          "16": {
+            "rescued": 2,
+            "from_cut_off": 1,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 1
+          }
+        }
+      },
+      "paired_hard": [
+        {
+          "budget": 1,
+          "seed": 1,
+          "parallel_only": 2,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 3,
+          "p": 0.5,
+          "p_range": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "budget": 2,
+          "seed": 1,
+          "parallel_only": 2,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 3,
+          "p": 0.5,
+          "p_range": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "budget": 4,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 1,
+          "neither": 4,
+          "p": 1.0,
+          "p_range": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "budget": 8,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 1,
+          "neither": 3,
+          "p": 1.0,
+          "p_range": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "budget": 16,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 2,
+          "neither": 3,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "paired_all": [
+        {
+          "budget": 1,
+          "seed": 1,
+          "parallel_only": 2,
+          "sequential_only": 0,
+          "both": 95,
+          "neither": 3,
+          "p": 0.5,
+          "p_range": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "budget": 2,
+          "seed": 1,
+          "parallel_only": 2,
+          "sequential_only": 0,
+          "both": 95,
+          "neither": 3,
+          "p": 0.5,
+          "p_range": [
+            0.25,
+            0.5
+          ]
+        },
+        {
+          "budget": 4,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 96,
+          "neither": 4,
+          "p": 1.0,
+          "p_range": [
+            0.25,
+            1.0
+          ]
+        },
+        {
+          "budget": 8,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 96,
+          "neither": 3,
+          "p": 1.0,
+          "p_range": [
+            0.5,
+            1.0
+          ]
+        },
+        {
+          "budget": 16,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 97,
+          "neither": 3,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "damage": {
+        "easy": 95,
+        "2": {
+          "broken": 0,
+          "ids": []
+        },
+        "4": {
+          "broken": 0,
+          "ids": []
+        },
+        "8": {
+          "broken": 0,
+          "ids": []
+        },
+        "16": {
+          "broken": 0,
+          "ids": []
+        }
+      },
+      "ties_hard": {
+        "n": 5,
+        "tied_at_16": 0,
+        "ids": []
+      },
+      "ties_all": {
+        "n": 100,
+        "tied_at_16": 0,
+        "ids": []
+      },
+      "coverage_hard": [
+        {
+          "budget": 1,
+          "coverage_expected": 2.1875,
+          "vote_correct_seed1": 2,
+          "vote_correct_range": [
+            1,
+            3
+          ],
+          "n": 5
+        },
+        {
+          "budget": 2,
+          "coverage_expected": 2.7916666666666665,
+          "vote_correct_seed1": 2,
+          "vote_correct_range": [
+            2,
+            3
+          ],
+          "n": 5
+        },
+        {
+          "budget": 4,
+          "coverage_expected": 3.180769230769231,
+          "vote_correct_seed1": 1,
+          "vote_correct_range": [
+            1,
+            4
+          ],
+          "n": 5
+        },
+        {
+          "budget": 8,
+          "coverage_expected": 3.4993006993006994,
+          "vote_correct_seed1": 2,
+          "vote_correct_range": [
+            2,
+            3
+          ],
+          "n": 5
+        },
+        {
+          "budget": 16,
+          "coverage_expected": 4.0,
+          "vote_correct_seed1": 2,
+          "vote_correct_range": [
+            2,
+            2
+          ],
+          "n": 5
+        }
+      ],
+      "input_tokens_hard": {
+        "1": {
+          "parallel": 187.5,
+          "sequential": 187.5
+        },
+        "2": {
+          "parallel": 375.0,
+          "sequential": 884.05
+        },
+        "4": {
+          "parallel": 750.0,
+          "sequential": 3748.35
+        }
+      },
+      "hard_without_label_errors": [
+        {
+          "budget": 1,
+          "n": 5,
+          "parallel_seed1": 2,
+          "sequential": 0
+        },
+        {
+          "budget": 2,
+          "n": 5,
+          "parallel_seed1": 2,
+          "sequential": 0
+        },
+        {
+          "budget": 4,
+          "n": 5,
+          "parallel_seed1": 1,
+          "sequential": 1
+        },
+        {
+          "budget": 8,
+          "n": 5,
+          "parallel_seed1": 2,
+          "sequential": 1
+        },
+        {
+          "budget": 16,
+          "n": 5,
+          "parallel_seed1": 2,
+          "sequential": 2
+        }
+      ],
+      "hard_finished_only": [
+        {
+          "budget": 1,
+          "n": 4,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 2,
+          "n": 4,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 4,
+          "n": 4,
+          "parallel_seed1": 0,
+          "sequential": 0
+        },
+        {
+          "budget": 8,
+          "n": 4,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 16,
+          "n": 4,
+          "parallel_seed1": 1,
+          "sequential": 1
+        }
+      ],
+      "truncation_control": null
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash": {
+      "run_key": "3557fe9643c458c9fe5b0d3a4a8a5b80",
+      "token_cap": 8192,
+      "truncation": {
+        "hard": 1,
+        "cut_off": 0,
+        "finished_wrong": 1,
+        "finished_wrong_ids": [
+          193
+        ],
+        "easy_cut_off": 0,
+        "hard_samples": {
+          "at_cap": 0,
+          "samples": 16
+        },
+        "easy_samples": {
+          "at_cap": 1,
+          "samples": 1584
+        },
+        "revision_rescues": {
+          "2": {
+            "rescued": 1,
+            "from_cut_off": 0,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 1
+          },
+          "4": {
+            "rescued": 0,
+            "from_cut_off": 0,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          },
+          "8": {
+            "rescued": 0,
+            "from_cut_off": 0,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          },
+          "16": {
+            "rescued": 0,
+            "from_cut_off": 0,
+            "from_cut_off_gold_in_text": 0,
+            "from_finished": 0
+          }
+        }
+      },
+      "paired_hard": [
+        {
+          "budget": 1,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 1,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 2,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 1,
+          "both": 0,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 4,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 8,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 16,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 0,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "paired_all": [
+        {
+          "budget": 1,
+          "seed": 1,
+          "parallel_only": 0,
+          "sequential_only": 0,
+          "both": 99,
+          "neither": 1,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 2,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 1,
+          "both": 98,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 4,
+          "seed": 1,
+          "parallel_only": 2,
+          "sequential_only": 0,
+          "both": 98,
+          "neither": 0,
+          "p": 0.5,
+          "p_range": [
+            0.5,
+            0.5
+          ]
+        },
+        {
+          "budget": 8,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 99,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "budget": 16,
+          "seed": 1,
+          "parallel_only": 1,
+          "sequential_only": 0,
+          "both": 99,
+          "neither": 0,
+          "p": 1.0,
+          "p_range": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "damage": {
+        "easy": 99,
+        "2": {
+          "broken": 1,
+          "ids": [
+            309
+          ]
+        },
+        "4": {
+          "broken": 1,
+          "ids": [
+            223
+          ]
+        },
+        "8": {
+          "broken": 0,
+          "ids": []
+        },
+        "16": {
+          "broken": 0,
+          "ids": []
+        }
+      },
+      "ties_hard": {
+        "n": 1,
+        "tied_at_16": 0,
+        "ids": []
+      },
+      "ties_all": {
+        "n": 100,
+        "tied_at_16": 0,
+        "ids": []
+      },
+      "coverage_hard": [
+        {
+          "budget": 1,
+          "coverage_expected": 0.875,
+          "vote_correct_seed1": 0,
+          "vote_correct_range": [
+            0,
+            1
+          ],
+          "n": 1
+        },
+        {
+          "budget": 2,
+          "coverage_expected": 0.9916666666666667,
+          "vote_correct_seed1": 0,
+          "vote_correct_range": [
+            0,
+            1
+          ],
+          "n": 1
+        },
+        {
+          "budget": 4,
+          "coverage_expected": 1.0,
+          "vote_correct_seed1": 1,
+          "vote_correct_range": [
+            1,
+            1
+          ],
+          "n": 1
+        },
+        {
+          "budget": 8,
+          "coverage_expected": 1.0,
+          "vote_correct_seed1": 1,
+          "vote_correct_range": [
+            1,
+            1
+          ],
+          "n": 1
+        },
+        {
+          "budget": 16,
+          "coverage_expected": 1.0,
+          "vote_correct_seed1": 1,
+          "vote_correct_range": [
+            1,
+            1
+          ],
+          "n": 1
+        }
+      ],
+      "input_tokens_hard": {
+        "1": {
+          "parallel": 79.75,
+          "sequential": 79.75
+        },
+        "2": {
+          "parallel": 159.5,
+          "sequential": 414.0
+        },
+        "4": {
+          "parallel": 319.0,
+          "sequential": 1734.25
+        }
+      },
+      "hard_without_label_errors": [
+        {
+          "budget": 1,
+          "n": 1,
+          "parallel_seed1": 0,
+          "sequential": 0
+        },
+        {
+          "budget": 2,
+          "n": 1,
+          "parallel_seed1": 0,
+          "sequential": 1
+        },
+        {
+          "budget": 4,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 8,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 16,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        }
+      ],
+      "hard_finished_only": [
+        {
+          "budget": 1,
+          "n": 1,
+          "parallel_seed1": 0,
+          "sequential": 0
+        },
+        {
+          "budget": 2,
+          "n": 1,
+          "parallel_seed1": 0,
+          "sequential": 1
+        },
+        {
+          "budget": 4,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 8,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        },
+        {
+          "budget": 16,
+          "n": 1,
+          "parallel_seed1": 1,
+          "sequential": 0
+        }
+      ],
+      "truncation_control": null
+    }
+  }
+}

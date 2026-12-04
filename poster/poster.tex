@@ -1,0 +1,214 @@
+% NeurIPS 2026 Education Track poster, 61 cm x 85 cm portrait.
+% Build: tectonic poster.tex   (images in img/, QR codes are generated vector)
+\documentclass{article}
+\usepackage[paperwidth=610mm,paperheight=850mm,margin=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{HelveticaNeue.ttc}[Path=/System/Library/Fonts/,FontIndex=0,
+  BoldFont=HelveticaNeue.ttc,BoldFeatures={FontIndex=1},
+  ItalicFont=HelveticaNeue.ttc,ItalicFeatures={FontIndex=2},
+  BoldItalicFont=HelveticaNeue.ttc,BoldItalicFeatures={FontIndex=3}]
+\setsansfont{HelveticaNeue.ttc}[Path=/System/Library/Fonts/,FontIndex=0,
+  BoldFont=HelveticaNeue.ttc,BoldFeatures={FontIndex=1},
+  ItalicFont=HelveticaNeue.ttc,ItalicFeatures={FontIndex=2},
+  BoldItalicFont=HelveticaNeue.ttc,BoldItalicFeatures={FontIndex=3}]
+\setmonofont{Menlo}
+\renewcommand\familydefault{\sfdefault}
+\usepackage{graphicx,xcolor,tikz,qrcode,enumitem,array}
+\usepackage[most]{tcolorbox}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+% Colours taken from the web lab, so the poster and the screen match.
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{ink2}{HTML}{4A5160}
+\definecolor{paper}{HTML}{F6F5F2}
+\definecolor{par}{HTML}{3B5BDB}
+\definecolor{seq}{HTML}{A56A12}
+\definecolor{ok}{HTML}{2E7D32}
+\definecolor{bad}{HTML}{C0504D}
+\definecolor{rule}{HTML}{DCD8D1}
+\definecolor{band}{HTML}{22262E}
+
+\newcommand{\body}{\fontsize{21}{27}\selectfont}
+\newcommand{\note}{\fontsize{18}{22}\selectfont}
+\newcommand{\head}[1]{{\fontsize{34}{40}\selectfont\bfseries\color{ink}#1}\par\vspace{4mm}}
+\newcommand{\pill}[2]{\tcbox[on line,colback=#1!10,colframe=#1,boxrule=1.6pt,arc=9mm,
+  left=7mm,right=7mm,top=2.5mm,bottom=2.5mm]{\fontsize{21}{24}\selectfont\bfseries\color{#1!80!black}#2}}
+\newtcolorbox{panel}[1][]{enhanced,colback=white,colframe=rule,boxrule=1.4pt,arc=3mm,
+  left=8mm,right=8mm,top=6mm,bottom=6mm,#1}
+\newcommand{\shotcrop}[3]{\begin{tcolorbox}[enhanced,colback=paper,colframe=rule,boxrule=1.2pt,arc=2mm,
+  left=2mm,right=2mm,top=2mm,bottom=2mm]\includegraphics[width=\linewidth,trim=#3,clip]{img/#1}\end{tcolorbox}
+  \vspace{-1mm}{\note\color{ink2}#2}\par}
+\newcommand{\shot}[2]{\begin{tcolorbox}[enhanced,colback=paper,colframe=rule,boxrule=1.2pt,arc=2mm,
+  left=2mm,right=2mm,top=2mm,bottom=2mm]\includegraphics[width=\linewidth]{img/#1}\end{tcolorbox}
+  \vspace{-1mm}{\note\color{ink2}#2}\par}
+\setlist[itemize]{leftmargin=9mm,itemsep=3mm,topsep=2mm,label={\color{par}\textbullet}}
+
+\newsavebox{\colL}\newsavebox{\colR}
+\begin{document}
+\pagecolor{paper}
+\color{ink}
+
+% ---------------------------------------------------------------- header
+\begin{minipage}[t]{430mm}\vspace{0pt}
+  {\fontsize{24}{28}\selectfont\color{ink2}\bfseries NEURIPS 2026 \,·\, EDUCATION TRACK}\par\vspace{6mm}
+  {\fontsize{68}{76}\selectfont\bfseries\raggedright\hyphenpenalty=10000 Same Compute, Different Allocation\par}\par\vspace{3mm}
+  {\fontsize{40}{48}\selectfont An interactive lab for deciding where test-time compute should go}\par\vspace{9mm}
+  {\fontsize{30}{36}\selectfont\bfseries Chandra Prakash Bathula\textsuperscript{1} \quad Ram Mohan Bathula}\par\vspace{2mm}
+  {\fontsize{24}{30}\selectfont\color{ink2}\textsuperscript{1}Saint Louis University}
+\end{minipage}\hfill
+\begin{minipage}[t]{128mm}\vspace{0pt}
+  \raggedleft
+  \begin{tcolorbox}[enhanced,colback=white,colframe=par,boxrule=2pt,arc=3mm,width=60mm,
+    left=3mm,right=3mm,top=3mm,bottom=3mm,halign=center,nobeforeafter]
+    \qrcode[height=45mm]{https://huggingface.co/spaces/ChandraPrakashBathula/test-time-compute}\par\vspace{2mm}
+    {\fontsize{17}{20}\selectfont\bfseries\color{par}Try the live lab}\par
+    {\fontsize{14}{17}\selectfont\color{ink2}no key, no install}
+  \end{tcolorbox}\hspace{4mm}%
+  \begin{tcolorbox}[enhanced,colback=white,colframe=ink,boxrule=2pt,arc=3mm,width=60mm,
+    left=3mm,right=3mm,top=3mm,bottom=3mm,halign=center,nobeforeafter]
+    \qrcode[height=45mm]{https://github.com/ChandraPrakash-Bathula/Test-Time-Computing}\par\vspace{2mm}
+    {\fontsize{17}{20}\selectfont\bfseries Code, runs, paper}\par
+    {\fontsize{14}{17}\selectfont\color{ink2}every number traced}
+  \end{tcolorbox}
+\end{minipage}
+
+\vspace{6mm}
+\pill{par}{Advanced undergrad · early graduate}\hspace{4mm}%
+\pill{seq}{Web lab + Python pipeline}\hspace{4mm}%
+\pill{ok}{Free · runs on bundled data, no API key}\hspace{4mm}%
+\pill{ink}{60–75 min core path}
+
+\vspace{6mm}
+% ---------------------------------------------------------------- gap banner
+\begin{tcolorbox}[enhanced,colback=band,colframe=band,arc=3mm,left=12mm,right=12mm,top=6mm,bottom=6mm]
+  \color{white}\fontsize{28}{35}\selectfont
+  Most material asks \emph{whether} to spend more inference compute. This lab asks \textbf{where to put a
+  fixed budget}: $B$ samples and a vote, or one answer revised $B$ times, and teaches students to
+  \textbf{tell a real effect from an artifact} before they believe it.
+\end{tcolorbox}
+
+\vspace{7mm}
+% ---------------------------------------------------------------- columns
+\sbox{\colL}{\begin{minipage}[t]{271mm}
+\body
+
+\begin{panel}
+\head{A lesson students click through}
+{\note\color{ink2}Thirteen gated acts; Act 3 asks for a prediction before anything is revealed.}\par\vspace{5mm}
+
+\begin{tikzpicture}[
+  stage/.style={draw=#1,line width=1.6pt,fill=#1!7,rounded corners=3mm,minimum width=243mm,
+    minimum height=21mm,align=left,inner xsep=6mm,text width=231mm,font=\fontsize{19}{23}\selectfont},
+  arr/.style={-{Latex[length=5mm,width=5mm]},line width=1.6pt,color=ink2}]
+  \node[stage=par] (a) {\textbf{1 · Predict} \hfill {\color{ink2}Acts 1–3 · 10 min}\\
+    One question the model gets wrong. Two ways to spend more compute. Commit to a guess.};
+  \node[stage=par,below=4mm of a] (b) {\textbf{2 · Reveal} \hfill {\color{ink2}Acts 4–5 · 5 min + slider homework}\\
+    All 16 samples beside the revision chain, on the same question.};
+  \node[stage=seq,below=4mm of b] (c) {\textbf{3 · Two ways to fail} \hfill {\color{ink2}Acts 6–7 · 20 min}\\
+    Coverage limits selection. Error detection limits revision.};
+  \node[stage=seq,below=4mm of c] (d) {\textbf{4 · A fair fight} \hfill {\color{ink2}Acts 8–9 · 20 min}\\
+    Matched budgets, Wilson intervals, paired tests, the truncation control.};
+  \node[stage=ok,below=4mm of d] (e) {\textbf{5 · Decide and doubt} \hfill {\color{ink2}Acts 10–13 · 5 min + homework}\\
+    Adaptive stopping, a budget decision, exercises, what this does \emph{not} show.};
+  \foreach \x/\y in {a/b,b/c,c/d,d/e} \draw[arr] (\x.south) -- (\y.north);
+\end{tikzpicture}
+
+\vspace{6mm}
+{\note\color{ink2}\textbf{Core path for one lecture:} Acts 1–4, 6–9, 13 (60–75 min). Acts 5, 10–12 work as homework.}
+\end{panel}
+
+\vspace{6mm}
+\begin{panel}
+\head{How it teaches}
+\begin{itemize}
+  \item \textbf{Predict before you see:} results stay hidden until the learner commits.
+  \item \textbf{Same budget or no comparison:} every comparison holds $B$ calls fixed.
+  \item \textbf{Real runs, bundled:} the whole lesson works offline, with no key.
+  \item \textbf{Mistakes kept in:} a label error and a token-cap artifact are taught, not hidden.
+\end{itemize}
+\end{panel}
+
+
+\vspace{6mm}
+\begin{panel}
+\head{Three numbers students learn to keep apart}
+\shot{coverage.png}{Act 6: of 12 questions gemma got wrong, the right answer was in the 16-sample pool
+for 7; the vote found 5.}
+\vspace{4mm}
+\textbf{Fixed-pool coverage} caps any rule that selects from the pool.
+\textbf{Coverage as $N$ grows} rises: more samples can add the answer.
+\textbf{Vote accuracy} can stay below both.
+\end{panel}
+
+\vspace{6mm}
+\begin{panel}
+\head{Learning outcomes}
+{\note\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{@{}p{38mm}p{205mm}@{}}
+\textbf{\color{par}Remember} & the families of test-time compute, and which ones the lab implements\\
+\textbf{\color{par}Understand} & why coverage limits voting and error detection limits revision\\
+\textbf{\color{par}Apply} & a matched-budget protocol to accuracy-versus-budget curves\\
+\textbf{\color{par}Analyse} & accuracy against calls, tokens and serial depth\\
+\textbf{\color{par}Evaluate} & a strategy difference with a paired test, not interval overlap\\
+\textbf{\color{par}Create} & an adaptive stopping policy, and defend a budget decision\\
+\end{tabular}}
+\end{panel}
+\end{minipage}}%
+\sbox{\colR}{\begin{minipage}[t]{279mm}
+\body
+
+\begin{panel}
+\head{See it, don't take our word}
+\shotcrop{act04.png}{Act 4: 16 independent answers (11 right) out-vote a revision chain that repeats its
+first mistake four times. Bars and chain are drawn from the recorded run.}{0 380 0 0}
+\end{panel}
+
+
+\vspace{6mm}
+\begin{panel}[colframe=seq,boxrule=2.4pt]
+\head{The lab's own cautionary result}
+On gpt-oss-120b, revision first appeared to beat voting by \textbf{41 points} at $B{=}4$. But 16 of its
+17 ``hard'' answers had been \textbf{cut off at 512 tokens}. The lab reruns them:\par\vspace{5mm}
+\shot{control.png}{Act 9: with room to finish, one answer solves 12 of 17 and the strategies tie at every
+budget; just saying ``continue'' does as well as revision.}
+\vspace{4mm}
+{\note The same holds for gpt-oss-20b. On gemma, whose answers finished, voting stayed ahead. A
+MATH-500 check left almost nothing to allocate: 95 and 99 of 100 right at the first attempt.}
+\end{panel}
+
+\vspace{6mm}
+\begin{panel}
+\head{Reproducible by design}
+\begin{tikzpicture}[stat/.style={align=center,text width=58mm,font=\fontsize{18}{22}\selectfont}]
+  \node[stat] (s1) {{\fontsize{50}{54}\selectfont\bfseries\color{par}3}\\bundled 100-question runs};
+  \node[stat,right=6mm of s1] (s2) {{\fontsize{50}{54}\selectfont\bfseries\color{ok}0}\\API keys needed to learn};
+  \node[stat,right=6mm of s2] (s3) {{\fontsize{50}{54}\selectfont\bfseries\color{seq}45}\\automated claim checks};
+  \node[stat,right=6mm of s3] (s4) {{\fontsize{50}{54}\selectfont\bfseries\color{ink}1}\\command rebuilds all tables};
+\end{tikzpicture}
+\end{panel}
+\end{minipage}}%
+\typeout{COLHEIGHTS L=\the\dimexpr\ht\colL+\dp\colL\relax\space R=\the\dimexpr\ht\colR+\dp\colR\relax\space PAGEGOAL-USED=\the\pagegoal\space TOTAL=\the\pagetotal}%
+\usebox{\colL}\hfill\usebox{\colR}
+
+\vfill
+% ---------------------------------------------------------------- adoption strip
+\begin{tcolorbox}[enhanced,colback=white,colframe=ink,boxrule=2pt,arc=3mm,left=10mm,right=10mm,top=5mm,bottom=5mm]
+\body
+\begin{minipage}[t]{352mm}
+{\fontsize{28}{33}\selectfont\bfseries Use it in your course}\par\vspace{2mm}
+\textbf{1}\enspace Open the live lab: it runs on the bundled data, no key needed.\\
+\textbf{2}\enspace Teach the core path in one lecture: Acts 1–4, 6–9 and 13.\\
+\textbf{3}\enspace Assign Acts 10–12; to run new models, add an API key and run \texttt{run\_all.py}.
+\end{minipage}\hfill
+\begin{minipage}[t]{170mm}
+{\fontsize{28}{33}\selectfont\bfseries Built with}\par\vspace{2mm}
+Next.js · FastAPI · Python\\GSM8K · MATH-500 · Together AI / OpenRouter\\\textbf{Open:} code MIT · content CC BY 4.0
+\end{minipage}
+\end{tcolorbox}
+
+\end{document}

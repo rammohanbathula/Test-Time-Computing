@@ -1,0 +1,13 @@
+# Pinned to the versions verified working on 2026-08-21 (macOS, Python 3.13.5).
+
+fastapi==0.141.1
+uvicorn[standard]==0.52.4
+httpx==0.28.1
+python-dotenv==1.2.3
+certifi==2026.7.22
+
+datasets==5.0.1          # the real GSM8K test split from Hugging Face
+
+# Used only by tools/verify_port.py, which executes the notebook's own cells
+# (they use pandas) to check the port against them.
+pandas==3.0.5

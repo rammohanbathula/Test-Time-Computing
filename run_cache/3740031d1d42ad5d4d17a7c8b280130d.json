@@ -1,0 +1,351 @@
+{
+  "run_id": "99bcbd791071",
+  "status": "done",
+  "phase": "done",
+  "error": null,
+  "created_at": "2026-09-01T03:00:37.486583+00:00",
+  "config": {
+    "question_count": 1,
+    "seed": 1,
+    "model": "google/gemma-4-31B-it",
+    "parallel_n": 16,
+    "sequential_rounds": 4,
+    "checkpoints": [
+      1,
+      4,
+      8,
+      16
+    ],
+    "max_tokens_per_call": 512,
+    "max_concurrency": 8,
+    "question_indices": [
+      275
+    ],
+    "estimated_api_calls": 20
+  },
+  "questions": [
+    {
+      "index": 0,
+      "gsm8k_index": 275,
+      "question": "Sean is practicing for his role in a theater production. He has to memorize his lines for two scenes and the lyrics to one solo song. His solo song has 54 lines in the lyrics. The first scene has twice the number of lines, but only a third of them are his lines. The second scene has six more lines than the song, and four-fifths of them are his. How many lines does Sean have to memorize?",
+      "gold": 138.0,
+      "answer": "The first scene has twice the number of lines as his solo song, so it has 2 * 54 = <<2*54=108>>108 lines.\nA third of them are Sean\u2019s lines, so he has to memorize 108 / 3 = <<108/3=36>>36 lines.\nThe second scene has 54 + 6 = <<54+6=60>>60 lines.\nFour fifths of the second scene\u2019s lines are Sean\u2019s, so he has to memorize 4 * 60 / 5 = 4 * 12 = <<4*60/5=48>>48 lines.\nSean has to memorize his entire solo song, so he has to memorize 54 + 36 + 48 = <<54+36+48=138>>138 lines in all.\n#### 138"
+    }
+  ],
+  "baselines": [
+    {
+      "index": 0,
+      "answer": null,
+      "gold": 138.0,
+      "correct": false,
+      "tokens": 512,
+      "text": ""
+    }
+  ],
+  "parallel": [
+    {
+      "question": "Sean is practicing for his role in a theater production. He has to memorize his lines for two scenes and the lyrics to one solo song. His solo song has 54 lines in the lyrics. The first scene has twice the number of lines, but only a third of them are his lines. The second scene has six more lines than the song, and four-fifths of them are his. How many lines does Sean have to memorize?",
+      "gold": 138.0,
+      "parallel_n1_correct": false,
+      "parallel_n1_tokens": 512,
+      "parallel_n1_vote": null,
+      "parallel_n4_correct": false,
+      "parallel_n4_tokens": 2048,
+      "parallel_n4_vote": null,
+      "parallel_n8_correct": false,
+      "parallel_n8_tokens": 4096,
+      "parallel_n8_vote": null,
+      "parallel_n16_correct": false,
+      "parallel_n16_tokens": 8192,
+      "parallel_n16_vote": 2.0
+    }
+  ],
+  "parallel_samples": [
+    [
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": null,
+        "tokens": 512
+      },
+      {
+        "answer": 2.0,
+        "tokens": 512
+      }
+    ]
+  ],
+  "sequential": [
+    [
+      {
+        "round": 1,
+        "answer": null,
+        "tokens": 512,
+        "correct": false,
+        "text": ""
+      },
+      {
+        "round": 2,
+        "answer": null,
+        "tokens": 1024,
+        "correct": false,
+        "text": ""
+      },
+      {
+        "round": 3,
+        "answer": null,
+        "tokens": 1536,
+        "correct": false,
+        "text": ""
+      },
+      {
+        "round": 4,
+        "answer": null,
+        "tokens": 2048,
+        "correct": false,
+        "text": ""
+      }
+    ]
+  ],
+  "chart_data": {
+    "easy": {
+      "label": "Easy (baseline-correct)",
+      "n": 0,
+      "parallel": {
+        "checkpoints": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "x": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "y": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "sequential": {
+        "checkpoints": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "x": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "y": [
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "hard": {
+      "label": "Hard (baseline-wrong)",
+      "n": 1,
+      "parallel": {
+        "checkpoints": [
+          1,
+          4,
+          8,
+          16
+        ],
+        "x": [
+          512.0,
+          2048.0,
+          4096.0,
+          8192.0
+        ],
+        "y": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "sequential": {
+        "checkpoints": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "x": [
+          512.0,
+          1024.0,
+          1536.0,
+          2048.0
+        ],
+        "y": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "summary": {
+    "headline": "On the 1 question the model got wrong first time, the two strategies finished level, both at 0%. No crossover appeared in this run.",
+    "notes": [
+      "Hard subset (n=1): parallel 0% at N=16 for ~8,192 tokens; sequential 0% at K=4 for ~2,048 tokens.",
+      "The hard subset holds 1 question. One question moves the accuracy by 100 points, so treat the hard panel as an illustration of the method, not as evidence about the strategies.",
+      "The sequential curve starts at 100% on the easy panel and 0% on the hard panel by construction: K=1 is the baseline call, and the baseline is what defines the split. Only the movement after K=1 is evidence about revision."
+    ],
+    "easy": {
+      "n": 0,
+      "empty": true
+    },
+    "hard": {
+      "n": 1,
+      "empty": false,
+      "parallel_final": {
+        "checkpoint": 16,
+        "accuracy": 0.0,
+        "tokens": 8192.0
+      },
+      "sequential_final": {
+        "checkpoint": 4,
+        "accuracy": 0.0,
+        "tokens": 2048.0
+      },
+      "parallel_best": {
+        "checkpoint": 1,
+        "accuracy": 0.0,
+        "tokens": 512.0
+      },
+      "sequential_best": {
+        "checkpoint": 1,
+        "accuracy": 0.0,
+        "tokens": 512.0
+      },
+      "final_margin": 0.0,
+      "sequential_ahead_at_end": false,
+      "sequential_cheaper_at_equal_accuracy": false,
+      "sequential_improved_over_own_start": false,
+      "parallel_improved_over_own_start": false,
+      "small_subset": true
+    }
+  },
+  "progress": {
+    "questions": 1,
+    "baselines_done": 1,
+    "parallel_samples_done": 16,
+    "parallel_samples_total": 16,
+    "parallel_questions_done": 1,
+    "sequential_rounds_done": 4,
+    "sequential_rounds_total": 4,
+    "easy_so_far": 0,
+    "hard_so_far": 1,
+    "api_calls_so_far": 20
+  },
+  "meta": {
+    "api_calls": 20,
+    "duration_s": 84.57,
+    "served_from_cache": false,
+    "origin_run_id": null,
+    "cache_key": "3740031d1d42ad5d4d17a7c8b280130d"
+  },
+  "parallel_results": [
+    {
+      "question": "Sean is practicing for his role in a theater production. He has to memorize his lines for two scenes and the lyrics to one solo song. His solo song has 54 lines in the lyrics. The first scene has twice the number of lines, but only a third of them are his lines. The second scene has six more lines than the song, and four-fifths of them are his. How many lines does Sean have to memorize?",
+      "gold": 138.0,
+      "parallel_n1_correct": false,
+      "parallel_n1_tokens": 512,
+      "parallel_n1_vote": null,
+      "parallel_n4_correct": false,
+      "parallel_n4_tokens": 2048,
+      "parallel_n4_vote": null,
+      "parallel_n8_correct": false,
+      "parallel_n8_tokens": 4096,
+      "parallel_n8_vote": null,
+      "parallel_n16_correct": false,
+      "parallel_n16_tokens": 8192,
+      "parallel_n16_vote": 2.0
+    }
+  ],
+  "sequential_results": [
+    {
+      "question": "Sean is practicing for his role in a theater production. He has to memorize his lines for two scenes and the lyrics to one solo song. His solo song has 54 lines in the lyrics. The first scene has twice the number of lines, but only a third of them are his lines. The second scene has six more lines than the song, and four-fifths of them are his. How many lines does Sean have to memorize?",
+      "gold": 138.0,
+      "sequential_k1_correct": false,
+      "sequential_k1_tokens": 512,
+      "sequential_k1_answer": null,
+      "sequential_k2_correct": false,
+      "sequential_k2_tokens": 1024,
+      "sequential_k2_answer": null,
+      "sequential_k3_correct": false,
+      "sequential_k3_tokens": 1536,
+      "sequential_k3_answer": null,
+      "sequential_k4_correct": false,
+      "sequential_k4_tokens": 2048,
+      "sequential_k4_answer": null,
+      "easy": false
+    }
+  ]
+}
