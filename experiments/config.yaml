@@ -1,0 +1,43 @@
+# Experiment configuration. Code reads this; nothing is hardcoded in the runners.
+#
+# Changing a value here changes the experiment, and because the cache key covers
+# the model, the question set and every sampling parameter, a change produces a
+# new cached run rather than silently reusing results from the old settings.
+
+evaluation:
+  dataset: openai/gsm8k          # main config, test split
+  n_questions: 100
+  seed: 42                       # selects which questions, reproducibly
+
+# The three reported runs. The analysis reads every completed 100-question run
+# in fixtures/ and run_cache/ regardless of this list; it is the record of what
+# was run. New runs from the Lab use the model pinned in backend/ttc_core.py.
+models:
+  - google/gemma-3n-E4B-it
+  - openai/gpt-oss-120b
+  - openai/gpt-oss-20b     # deprecated by the provider 2026-09-15; run is frozen
+
+sampling:
+  parallel_n: 16                 # size of the sample pool per question
+  sequential_rounds: 16          # revision chain length, K=1 is the baseline call
+  temperature_greedy: 0.0        # baseline and revisions
+  temperature_sample: 0.7        # parallel samples
+  max_tokens_per_call: 512
+  max_concurrency: 8
+
+budgets: [1, 2, 4, 8, 16]        # matched-budget comparison, in model calls
+
+strategies:
+  - one_shot
+  - parallel
+  - sequential
+  - verify_select
+  - adaptive
+
+adaptive:
+  thresholds: [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  min_samples: 2                 # drawn as one block before any check
+
+analysis:
+  order_seeds: 5                 # permutations of each sample pool, for variance
+  confidence: 0.95               # Wilson score intervals
