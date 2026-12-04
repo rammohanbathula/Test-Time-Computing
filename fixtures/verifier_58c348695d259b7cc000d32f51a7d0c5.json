@@ -1,0 +1,495 @@
+{
+  "cache_key": "58c348695d259b7cc000d32f51a7d0c5",
+  "run_id": "47934c4e0f7a",
+  "model": "openai/gpt-oss-20b",
+  "prompt": "You are checking candidate answers to a maths problem. Several independent attempts produced the answers listed below, and they disagree. Work the problem out yourself, then say which of the candidates is correct. You must choose one of the listed candidates. End your response with a final line in exactly this format:\nFinal Answer: <number>",
+  "totals": {
+    "hard": 18,
+    "covered": 12,
+    "vote": 11,
+    "verifier": 7,
+    "converted": 7,
+    "choosable": 14,
+    "off_ballot": 0,
+    "off_ballot_right": 0,
+    "extra_calls": 14
+  },
+  "rows": [
+    {
+      "index": 0,
+      "gold": 2280.0,
+      "options": [
+        [
+          2180.0,
+          16
+        ]
+      ],
+      "forced": true,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": 2180.0,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 0
+    },
+    {
+      "index": 5,
+      "gold": 45.0,
+      "options": [],
+      "forced": true,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 0
+    },
+    {
+      "index": 19,
+      "gold": 40.0,
+      "options": [
+        [
+          40.0,
+          11
+        ],
+        [
+          12.0,
+          1
+        ],
+        [
+          21.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 40.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 493
+    },
+    {
+      "index": 30,
+      "gold": 145.0,
+      "options": [
+        [
+          145.0,
+          7
+        ],
+        [
+          4.0,
+          2
+        ],
+        [
+          30.0,
+          2
+        ],
+        [
+          1.0,
+          1
+        ],
+        [
+          3.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 145.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 439
+    },
+    {
+      "index": 40,
+      "gold": 50.0,
+      "options": [
+        [
+          50.0,
+          13
+        ],
+        [
+          112.0,
+          1
+        ],
+        [
+          5.0,
+          1
+        ],
+        [
+          25.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 50.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 282
+    },
+    {
+      "index": 44,
+      "gold": 192.0,
+      "options": [],
+      "forced": true,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 0
+    },
+    {
+      "index": 55,
+      "gold": 36.0,
+      "options": [
+        [
+          38.0,
+          2
+        ],
+        [
+          36.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": false,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 58,
+      "gold": 50.0,
+      "options": [
+        [
+          50.0,
+          8
+        ],
+        [
+          54.0,
+          3
+        ],
+        [
+          15.0,
+          2
+        ],
+        [
+          3.0,
+          1
+        ],
+        [
+          4.0,
+          1
+        ],
+        [
+          5.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 50.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 348
+    },
+    {
+      "index": 61,
+      "gold": 23.0,
+      "options": [
+        [
+          23.0,
+          13
+        ],
+        [
+          4.0,
+          2
+        ],
+        [
+          6.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 23.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 148
+    },
+    {
+      "index": 67,
+      "gold": 130.0,
+      "options": [
+        [
+          130.0,
+          7
+        ],
+        [
+          65.0,
+          3
+        ],
+        [
+          26.0,
+          1
+        ],
+        [
+          13.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 68,
+      "gold": 2125.0,
+      "options": [
+        [
+          2125.0,
+          6
+        ],
+        [
+          500.0,
+          2
+        ],
+        [
+          3.0,
+          1
+        ],
+        [
+          4.0,
+          1
+        ],
+        [
+          1500.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 2125.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 405
+    },
+    {
+      "index": 75,
+      "gold": 4400.0,
+      "options": [
+        [
+          400.0,
+          4
+        ],
+        [
+          200.0,
+          2
+        ],
+        [
+          40.0,
+          1
+        ],
+        [
+          3.0,
+          1
+        ],
+        [
+          600.0,
+          1
+        ],
+        [
+          10.0,
+          1
+        ],
+        [
+          1.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 77,
+      "gold": 64.0,
+      "options": [
+        [
+          64.0,
+          3
+        ],
+        [
+          0.06,
+          3
+        ],
+        [
+          4.0,
+          2
+        ],
+        [
+          16.0,
+          1
+        ],
+        [
+          8.0,
+          1
+        ],
+        [
+          2.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 81,
+      "gold": 6.0,
+      "options": [
+        [
+          6.0,
+          6
+        ],
+        [
+          50.0,
+          5
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 84,
+      "gold": 35.0,
+      "options": [
+        [
+          35.0,
+          4
+        ],
+        [
+          70.0,
+          2
+        ],
+        [
+          20.0,
+          2
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 88,
+      "gold": 170.0,
+      "options": [
+        [
+          40.0,
+          1
+        ],
+        [
+          20.0,
+          1
+        ],
+        [
+          80.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": null,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 512
+    },
+    {
+      "index": 92,
+      "gold": 310.0,
+      "options": [
+        [
+          310.0,
+          7
+        ],
+        [
+          2.0,
+          3
+        ],
+        [
+          40.0,
+          1
+        ],
+        [
+          3.0,
+          1
+        ],
+        [
+          10.0,
+          1
+        ],
+        [
+          4.0,
+          1
+        ]
+      ],
+      "forced": false,
+      "in_pool": true,
+      "vote_correct": true,
+      "picked": 310.0,
+      "off_ballot": false,
+      "correct": true,
+      "tokens": 404
+    },
+    {
+      "index": 97,
+      "gold": 1600.0,
+      "options": [
+        [
+          24.0,
+          1
+        ]
+      ],
+      "forced": true,
+      "in_pool": false,
+      "vote_correct": false,
+      "picked": 24.0,
+      "off_ballot": false,
+      "correct": false,
+      "tokens": 0
+    }
+  ]
+}

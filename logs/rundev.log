@@ -1,0 +1,9 @@
+[env] repaired stale SSL_CERT_FILE -> /Users/chandraprakashbathula/Desktop/Test-time/.venv/lib/python3.13/site-packages/certifi/cacert.pem
+starting FastAPI backend...
+  ... still starting. If this is the first run after a while, the files
+      are probably being re-downloaded from iCloud. See README, Slow first start.
+
+stopping...
+  FAILED  backend   http://127.0.0.1:8010 did not come up within 240s, see logs/
+
+stopping...

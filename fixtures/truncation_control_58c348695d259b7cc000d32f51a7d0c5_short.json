@@ -1,0 +1,1445 @@
+{
+  "source_run": "58c348695d259b7cc000d32f51a7d0c5",
+  "model": "openai/gpt-oss-20b",
+  "host": "OpenRouter, pinned to coreweave/fp4",
+  "date": "2026-11-21",
+  "long_cap": 2048,
+  "short_cap": 512,
+  "hard_indices": [
+    0,
+    5,
+    19,
+    30,
+    40,
+    44,
+    55,
+    58,
+    61,
+    67,
+    68,
+    75,
+    77,
+    81,
+    84,
+    88,
+    92,
+    97
+  ],
+  "gsm8k_indices": [
+    1309,
+    457,
+    54,
+    696,
+    541,
+    255,
+    93,
+    163,
+    1301,
+    546,
+    146,
+    777,
+    1310,
+    114,
+    821,
+    1161,
+    810,
+    505
+  ],
+  "golds": [
+    2280.0,
+    45.0,
+    40.0,
+    145.0,
+    50.0,
+    192.0,
+    36.0,
+    50.0,
+    23.0,
+    130.0,
+    2125.0,
+    4400.0,
+    64.0,
+    6.0,
+    35.0,
+    170.0,
+    310.0,
+    1600.0
+  ],
+  "arms": {
+    "baseline_512": [
+      {
+        "answer": 2180.0,
+        "correct": false,
+        "complete": true,
+        "tokens": 346,
+        "at_cap": false,
+        "text": "First, list the amounts each girl raised:\n\n- Alexandra raised \\(430\\) dollars.  \n- Kim raised \\(320\\) dollars more than Alexandra, so  \n  \\[\n  \\text{Kim} = 430 + 320 = 750 \\text{ dollars}.\n  \\]\n- Sarah raised \\(300\\) dollars.  \n- Maryam raised \\(400\\) dollars more than Sarah, so  \n  \\[\n  \\text{Maryam} = 300 + 400 = 700 \\text{ dollars}.\n  \\]\n\nNow add all four amounts together to find the total money raised:\n\n\\[\n\\begin{aligned}\n\\text{Total} &= 430 + 750 + 300 + 700 \\\\\n             &= (430 + 750) + (300 + 700) \\\\\n             &= 1180 + 1000 \\\\\n             &= 2180 \\text{ dollars}.\n\\end{aligned}\n\\]\n\n**Final Answer:** 2180"
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": 21.0,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "First, note the two groups of kittens:\n\n1. **Adopted kittens** \u2013 The sisters are already carrying 7 kittens that they adopted from the shelter.\n\n2. **New kittens from the house cats** \u2013  \n   - Patchy has had **thrice** the number of adopted kittens.  \n     \\[\n     \\text{Patchy\u2019s kittens} = 3 \\times 7 = 21\n     \\"
+      },
+      {
+        "answer": 105.0,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "First, find each student\u2019s points.\n\n1. **Adam**: 50 points (given).\n\n2. **Betty**: 30\u202f% more than Adam  \n   \\[\n   \\text{Betty} = 50 + 0.30 \\times 50 = 50 + 15 = 65 \\text{ points}.\n   \\]\n\n3. **Tom**: 30 points less than Betty  \n   \\[\n   \\text{Tom} = 65 - 30 = 35 \\text{ points}.\n   \\]\n\n4. **Marta**: 3 times as many points as Tom  \n   \\[\n   \\text{Marta} = 3 \\times 35 = 105 \\text{"
+      },
+      {
+        "answer": 25.0,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "First, let the daily amount Elvis saves in the first half of April be \\(x\\) dollars.  \nBecause he wants to save twice as much daily in the second half, the daily amount in the second half is \\(2x\\) dollars.\n\nApril has 30 days, so each half of the month contains 15 days.\n\nTotal savings for the month:\n\\[\n15x \\;(\\text{first half}) \\;+\\; 15(2x) \\;(\\text{second half}) = 15x + 30x = 45x.\n\\]\n\nHe wants this to equal his target of \\$1125:\n\\[\n45x = 1125 \\quad\\Longrightarrow\\quad x = \\frac{1125}{45} = 25.\n\\]\n\nThus the daily saving in the first half is \\$25, and in the second half it is twice that:\n\\"
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": 1.0,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "First, determine the price of each type of toy.\n\n- One red car costs \\$4.  \n- One action figure costs \\$5.  \n- The doll costs as much as 3 action figures, so  \n  \\[\n  \\text{Doll price} = 3 \\times \\$5 = \\$15.\n  \\]\n\nNow calculate the total value of all the toys in the room.\n\n1. **Red cars**:  \n   \\(5 \\text{ cars} \\times \\$4 = \\$20\\)\n\n2. **Action figures**:  \n   \\(3 \\text{ figures} \\times \\$5 = \\$15\\)\n\n3. **Doll**:  \n   \\(1 \\text{ doll} \\times"
+      },
+      {
+        "answer": 23.0,
+        "correct": true,
+        "complete": true,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "Randy starts with  \n- 9 oatmeal + 4 chocolate chip + 5 sugar = **18** cookies.\n\n1. **Snack** \u2013 eats 1 of each flavor:  \n   - Oatmeal: 9\u202f\u2192\u202f8  \n   - Chocolate: 4\u202f\u2192\u202f3  \n   - Sugar: 5\u202f\u2192\u202f4  \n   Total left: 8\u202f+\u202f3\u202f+\u202f4 = **15**.\n\n2. **Lunch** \u2013 eats 2 oatmeal:  \n   - Oatmeal: 8\u202f\u2192\u202f6  \n   Total left: 6\u202f+\u202f3\u202f+\u202f4 = **13**.\n\n3. **Gifts** \u2013 gives 2 sugar cookies:  \n   - Sugar: 4\u202f\u2192\u202f2  \n   Total left: 6\u202f+\u202f3\u202f+\u202f2 = **11**.\n\n4. **Dinner baking** \u2013 bakes 4 of each flavor:  \n   - Oatmeal: 6\u202f+\u202f4 = 10  \n   - Chocolate: 3\u202f+\u202f4 = 7  \n   - Sugar: 2\u202f+\u202f4 = 6  \n   Total now: 10\u202f+\u202f7\u202f+\u202f6 = **23**.\n\nFinal Answer: 23"
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": 4.0,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "Aaron\u2019s speed is twice Vanessa\u2019s speed, and Vanessa ran twice the distance Aaron ran.  \nLet \\(v_V\\) be Vanessa\u2019s speed (miles per minute). Then Aaron\u2019s speed is \\(2v_V\\).\n\nVanessa ran 4 miles, so Aaron ran half that distance:\n\\[\n\\text{Aaron\u2019s distance"
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": "Let  \n\n- \\(J\\) = maximum number of photographs Jamal\u2019s phone can hold  \n- \\(B\\) ="
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      },
+      {
+        "answer": null,
+        "correct": false,
+        "complete": false,
+        "tokens": 512,
+        "at_cap": true,
+        "text": ""
+      }
+    ],
+    "continue_512": [
+      [
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 346,
+          "at_cap": false,
+          "text": "First, list the amounts each girl raised:\n\n- Alexandra raised \\(430\\) dollars.  \n- Kim raised \\(320\\) dollars more than Alexandra, so  \n  \\[\n  \\text{Kim} = 430 + 320 = 750 \\text{ dollars}.\n  \\]\n- Sarah raised \\(300\\) dollars.  \n- Maryam raised \\(400\\) dollars more than Sarah, so  \n  \\[\n  \\text{Maryam} = 300 + 400 = 700 \\text{ dollars}.\n  \\]\n\nNow add all four amounts together to find the total money raised:\n\n\\[\n\\begin{aligned}\n\\text{Total} &= 430 + 750 + 300 + 700 \\\\\n             &= (430 + 750) + (300 + 700) \\\\\n             &= 1180 + 1000 \\\\\n             &= 2180 \\text{ dollars}.\n\\end{aligned}\n\\]\n\n**Final Answer:** 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 430,
+          "at_cap": false,
+          "text": "Final Answer: 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 149,
+          "at_cap": false,
+          "text": "Final Answer: 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 216,
+          "at_cap": false,
+          "text": "Final Answer: 2180"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": 21.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, note the two groups of kittens:\n\n1. **Adopted kittens** \u2013 The sisters are already carrying 7 kittens that they adopted from the shelter.\n\n2. **New kittens from the house cats** \u2013  \n   - Patchy has had **thrice** the number of adopted kittens.  \n     \\[\n     \\text{Patchy\u2019s kittens} = 3 \\times 7 = 21\n     \\"
+        },
+        {
+          "answer": 40.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 241,
+          "at_cap": false,
+          "text": "Patchy\u2019s kittens = 3 \u00d7 7 = 21  \nTrixie\u2019s kittens = 12  \n\nNew kittens from the house cats = 21 + 12 = 33  \n\nTotal kittens the family now has = adopted kittens + new kittens  \n= 7 + 33 = 40  \n\nFinal Answer: 40"
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 40.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 215,
+          "at_cap": false,
+          "text": "Final Answer: 40"
+        }
+      ],
+      [
+        {
+          "answer": 105.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, find each student\u2019s points.\n\n1. **Adam**: 50 points (given).\n\n2. **Betty**: 30\u202f% more than Adam  \n   \\[\n   \\text{Betty} = 50 + 0.30 \\times 50 = 50 + 15 = 65 \\text{ points}.\n   \\]\n\n3. **Tom**: 30 points less than Betty  \n   \\[\n   \\text{Tom} = 65 - 30 = 35 \\text{ points}.\n   \\]\n\n4. **Marta**: 3 times as many points as Tom  \n   \\[\n   \\text{Marta} = 3 \\times 35 = 105 \\text{"
+        },
+        {
+          "answer": 145.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 217,
+          "at_cap": false,
+          "text": "Marta: 3 times as many points as Tom  \n\\[\n\\text{Marta} = 3 \\times 35 = 105 \\text{ points}.\n\\]\n\nNow sum all the points in the class:\n\n\\[\n\\text{Total} = \\text{Adam} + \\text{Betty} + \\text{Tom} + \\text{Marta}\n            = 50 + 65 + 35 + 105\n            = 255 \\text{ points}.\n\\]\n\nThe class needs a minimum of 400 points to go on the trip.  \nPoints still needed:\n\n\\[\n400 - 255 = 145 \\text{ points}.\n\\]\n\nFinal Answer: 145"
+        },
+        {
+          "answer": 145.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 361,
+          "at_cap": false,
+          "text": "Final Answer: 145"
+        },
+        {
+          "answer": 145.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 127,
+          "at_cap": false,
+          "text": "Final Answer: 145"
+        }
+      ],
+      [
+        {
+          "answer": 25.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, let the daily amount Elvis saves in the first half of April be \\(x\\) dollars.  \nBecause he wants to save twice as much daily in the second half, the daily amount in the second half is \\(2x\\) dollars.\n\nApril has 30 days, so each half of the month contains 15 days.\n\nTotal savings for the month:\n\\[\n15x \\;(\\text{first half}) \\;+\\; 15(2x) \\;(\\text{second half}) = 15x + 30x = 45x.\n\\]\n\nHe wants this to equal his target of \\$1125:\n\\[\n45x = 1125 \\quad\\Longrightarrow\\quad x = \\frac{1125}{45} = 25.\n\\]\n\nThus the daily saving in the first half is \\$25, and in the second half it is twice that:\n\\"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 101,
+          "at_cap": false,
+          "text": "Thus the daily saving in the first half is \\$25, and in the second half it is twice that: \\$50 per day.  \n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 445,
+          "at_cap": false,
+          "text": "Final Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 117,
+          "at_cap": false,
+          "text": "Final Answer: 50"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 36.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 340,
+          "at_cap": false,
+          "text": "Final Answer: 36"
+        },
+        {
+          "answer": 36.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 378,
+          "at_cap": false,
+          "text": "Final Answer: 36"
+        },
+        {
+          "answer": 36.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 253,
+          "at_cap": false,
+          "text": "Final Answer: 36"
+        }
+      ],
+      [
+        {
+          "answer": 1.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, determine the price of each type of toy.\n\n- One red car costs \\$4.  \n- One action figure costs \\$5.  \n- The doll costs as much as 3 action figures, so  \n  \\[\n  \\text{Doll price} = 3 \\times \\$5 = \\$15.\n  \\]\n\nNow calculate the total value of all the toys in the room.\n\n1. **Red cars**:  \n   \\(5 \\text{ cars} \\times \\$4 = \\$20\\)\n\n2. **Action figures**:  \n   \\(3 \\text{ figures} \\times \\$5 = \\$15\\)\n\n3. **Doll**:  \n   \\(1 \\text{ doll} \\times"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 166,
+          "at_cap": false,
+          "text": "3. Doll:  \n   \\(1 \\text{ doll} \\times \\$15 = \\$15\\)\n\nNow add the values of all the toys:\n\n\\[\n\\text{Total} = \\$20 \\;(\\text{red cars}) + \\$15 \\;(\\text{action figures}) + \\$15 \\;(\\text{doll}) = \\$50.\n\\]\n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 505,
+          "at_cap": false,
+          "text": "Final Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 215,
+          "at_cap": false,
+          "text": "Final Answer: 50"
+        }
+      ],
+      [
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Randy starts with  \n- 9 oatmeal + 4 chocolate chip + 5 sugar = **18** cookies.\n\n1. **Snack** \u2013 eats 1 of each flavor:  \n   - Oatmeal: 9\u202f\u2192\u202f8  \n   - Chocolate: 4\u202f\u2192\u202f3  \n   - Sugar: 5\u202f\u2192\u202f4  \n   Total left: 8\u202f+\u202f3\u202f+\u202f4 = **15**.\n\n2. **Lunch** \u2013 eats 2 oatmeal:  \n   - Oatmeal: 8\u202f\u2192\u202f6  \n   Total left: 6\u202f+\u202f3\u202f+\u202f4 = **13**.\n\n3. **Gifts** \u2013 gives 2 sugar cookies:  \n   - Sugar: 4\u202f\u2192\u202f2  \n   Total left: 6\u202f+\u202f3\u202f+\u202f2 = **11**.\n\n4. **Dinner baking** \u2013 bakes 4 of each flavor:  \n   - Oatmeal: 6\u202f+\u202f4 = 10  \n   - Chocolate: 3\u202f+\u202f4 = 7  \n   - Sugar: 2\u202f+\u202f4 = 6  \n   Total now: 10\u202f+\u202f7\u202f+\u202f6 = **23**.\n\nFinal Answer: 23"
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 218,
+          "at_cap": false,
+          "text": "Final Answer: 23"
+        },
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 146,
+          "at_cap": false,
+          "text": "Final Answer: 23"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 130.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 395,
+          "at_cap": false,
+          "text": "The total number of letters Elise writes is 130.  \nFinal Answer: 130"
+        },
+        {
+          "answer": 130.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 504,
+          "at_cap": false,
+          "text": "Elise writes the alphabet (26 letters) in the following way:\n\n1. **Full alphabet twice**  \n   \\(2 \\times 26 = 52\\) letters.\n\n2. **Half of the alphabet once**  \n   Half of 26 is \\(13\\) letters.  \n   \\(52 + 13 = 65\\) letters written so far.\n\n3. **Re\u2011writes everything she has already written**  \n   She writes the 65 letters again.  \n   \\(65 + 65 = 130\\) letters in total.\n\nThus, Elise writes a total of 130 letters.\n\nFinal Answer: 130"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 2125.0,
+          "correct": true,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Johnny has three boxed sets on the floor:\n\n1. The first set contains **500** pieces.  \n2. The second set has **3 times more pieces** than the first set.  \n   - \u201c3 times more\u201d is interpreted as three times as many pieces, so  \n     \\(3 \\times 500 = 1500\\) pieces.  \n3. The third set contains **1/4 the number of pieces** of the first set.  \n   - \\( \\frac{1}{4} \\times 500 = 125\\) pieces.\n\nNow add the pieces from all three sets:\n\n\\[\n\\text{Total} = 500 + 1500 + 125 = 2125"
+        },
+        {
+          "answer": 2125.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 221,
+          "at_cap": false,
+          "text": "Therefore, Johnny picks up **2125** blocks.  \nFinal Answer: 2125"
+        },
+        {
+          "answer": 2125.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 165,
+          "at_cap": false,
+          "text": "Final Answer: 2125"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 1.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, determine how many movies fall into each category.\n\n1. **Series movies**  \n   - A third of the 600 movies are in series.  \n   \\[\n   \\frac{1"
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": 4.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Aaron\u2019s speed is twice Vanessa\u2019s speed, and Vanessa ran twice the distance Aaron ran.  \nLet \\(v_V\\) be Vanessa\u2019s speed (miles per minute). Then Aaron\u2019s speed is \\(2v_V\\).\n\nVanessa ran 4 miles, so Aaron ran half that distance:\n\\[\n\\text{Aaron\u2019s distance"
+        },
+        {
+          "answer": 64.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 410,
+          "at_cap": false,
+          "text": "Aaron\u2019s speed is twice Vanessa\u2019s speed, and Vanessa ran twice the distance Aaron ran.  \nLet \\(v_V\\) be Vanessa\u2019s speed (miles per minute). Then Aaron\u2019s speed is \\(2v_V\\).\n\nVanessa ran 4 miles, so Aaron ran half that distance:\n\\[\n\\text{Aaron\u2019s distance}= \\frac{4}{2}=2 \\text{ miles}.\n\\]\n\nAaron\u2019s time is given as 16 minutes, so using \\( \\text{time} = \\frac{\\text{distance}}{\\text{speed}}\\):\n\n\\[\n16 = \\frac{2}{2v_V}\\quad\\Longrightarrow\\quad 16 = \\frac{1}{v_V}\\quad\\Longrightarrow\\quad v_V = \\frac{1}{16}\\text{ miles per minute}.\n\\]\n\nNow find Vanessa\u2019s time:\n\n\\[\n\\text{time}_V = \\frac{\\text{distance}}{\\text{speed}} = \\frac{4}{\\frac{1}{16}} = 4 \\times 16 = 64 \\text{ minutes}.\n\\]\n\nFinal Answer: 64"
+        },
+        {
+          "answer": 64.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 170,
+          "at_cap": false,
+          "text": "Final Answer: 64"
+        },
+        {
+          "answer": 64.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 172,
+          "at_cap": false,
+          "text": "Final Answer: 64"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Let  \n\n- \\(J\\) = maximum number of photographs Jamal\u2019s phone can hold  \n- \\(B\\) ="
+        },
+        {
+          "answer": 50.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "- \\(B\\) = maximum number of photographs Brittany\u2019s phone can hold  \n- \\(D\\) = number of ducks in Jamal\u2019s photograph  \n\nFrom the problem statement we have the following relationships:\n\n1. Jamal\u2019s phone can hold 6 times as many photographs as Brittany\u2019s phone:  \n   \\[\n   J = 6B\n   \\]\n\n2. Brittany\u2019s phone can hold 50 times as many photographs as the number of ducks in Jamal\u2019s photograph:  \n   \\[\n   B = 50D\n   \\]\n\nWe are told that Jamal\u2019s phone can hold"
+        },
+        {
+          "answer": 6.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 217,
+          "at_cap": false,
+          "text": "We are told that Jamal\u2019s phone can hold  \n\n\\[\nJ = 1800 \\text{ photographs.}\n\\]\n\nUsing the first relationship \\(J = 6B\\),\n\n\\[\n6B = 1800 \\;\\Longrightarrow\\; B = \\frac{1800}{6} = 300.\n\\]\n\nNow use the second relationship \\(B = 50D\\):\n\n\\[\n50D = 300 \\;\\Longrightarrow\\; D = \\frac{300}{50} = 6.\n\\]\n\nThus, the number of ducks in Jamal\u2019s photograph is  \n\nFinal Answer: 6"
+        },
+        {
+          "answer": 6.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 409,
+          "at_cap": false,
+          "text": "Thus, the number of ducks in Jamal\u2019s photograph is 6.  \nFinal Answer: 6"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 1.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, determine how much land Abraham sold in each transaction.\n\n1. **First sale**  \n  "
+        },
+        {
+          "answer": 80.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "1. **First sale**  \n   Abraham sold half of his 80\u202fm\u00b2 of land.  \n  "
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 20.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The number of students doubles at the end of each month.  \nWe start with 10 students at the beginning of the year (month\u202f0).\n\n| Month | Students at the end of the month |\n|-------|----------------------------------|\n| 0 (start) | 10 |\n| 1 (end of Jan) | \\(10 \\times 2 = 20\\) |\n| 2 (end of Feb) | \\(20 \\times "
+        },
+        {
+          "answer": 310.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 414,
+          "at_cap": false,
+          "text": "The number of students doubles at the end of each month.  \nWe start with 10 students at the beginning of the year (month\u202f0).\n\n| Month | Students at the end of the month |\n|-------|----------------------------------|\n| 0 (start) | 10 |\n| 1 (end of Jan) | \\(10 \\times 2 = 20\\) |\n| 2 (end of Feb) | \\(20 \\times 2 = 40\\) |\n| 3 (end of Mar) | \\(40 \\times 2 = 80\\) |\n| 4 (end of Apr) | \\(80 \\times 2 = 160\\) |\n| 5 (end of May) | \\(160 \\times 2 = 320\\) |\n\nBy the end of May there are 320 students on campus.  \nThe number of students that have joined since the beginning of the year is\n\n\\[\n320 \\;-\\; 10 \\;=\\; 310.\n\\]\n\n**Final Answer:** 310"
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 8.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, determine the cost per stick for each type of lumber.\n\n- A 2\u202f\u00d7\u202f4 costs \\$4 and yields 200 sticks  \n  \\[\n  \\text{Cost per stick} = \\frac{\\$4}{200} = \\$0.02 \\text{ per stick}\n  \\]\n\n- A 2\u202f\u00d7\u202f8 costs \\$6 and yields 400 sticks  \n  \\[\n  \\text{Cost per stick} = \\frac{\\$6}{400} = \\$0.015 \\text{ per stick}\n  \\]\n\nThe 2\u202f\u00d7\u202f8 is cheaper per stick (\\$0.015 vs. \\$0.02), so to maximize the number of sticks Frederick should buy only 2\u202f\u00d7\u202f8 pieces.\n\nWith \\$24, the number of 2\u202f\u00d7\u202f8 pieces he can buy is  \n\\[\n\\frac{\\$"
+        },
+        {
+          "answer": 1600.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 188,
+          "at_cap": false,
+          "text": "With \\$24, the number of 2\u202f\u00d7\u202f8 pieces he can buy is  \n\\[\n\\frac{\\$24}{\\$6 \\text{ per piece}} = 4 \\text{ pieces}.\n\\]\nEach 2\u202f\u00d7\u202f8 yields 400 sticks, so the total number of sticks is  \n\\[\n4 \\times 400 = 1600.\n\\]\n\nFinal Answer: 1600"
+        }
+      ]
+    ],
+    "revise_512": [
+      [
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 346,
+          "at_cap": false,
+          "text": "First, list the amounts each girl raised:\n\n- Alexandra raised \\(430\\) dollars.  \n- Kim raised \\(320\\) dollars more than Alexandra, so  \n  \\[\n  \\text{Kim} = 430 + 320 = 750 \\text{ dollars}.\n  \\]\n- Sarah raised \\(300\\) dollars.  \n- Maryam raised \\(400\\) dollars more than Sarah, so  \n  \\[\n  \\text{Maryam} = 300 + 400 = 700 \\text{ dollars}.\n  \\]\n\nNow add all four amounts together to find the total money raised:\n\n\\[\n\\begin{aligned}\n\\text{Total} &= 430 + 750 + 300 + 700 \\\\\n             &= (430 + 750) + (300 + 700) \\\\\n             &= 1180 + 1000 \\\\\n             &= 2180 \\text{ dollars}.\n\\end{aligned}\n\\]\n\n**Final Answer:** 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 235,
+          "at_cap": false,
+          "text": "The calculations are correct.  \n- Alexandra: \\(430\\)  \n- Kim: \\(430 + 320 = 750\\)  \n- Sarah: \\(300\\)  \n- Maryam: \\(300 + 400 = 700\\)  \n\nAdding them: \\(430 + 750 + 300 + 700 = 2180\\).  \nThus the total amount raised is 2180 dollars.  \n\nFinal Answer: 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 210,
+          "at_cap": false,
+          "text": "The reasoning and arithmetic are correct.  \n- Alexandra raised \\(430\\).  \n- Kim raised \\(430 + 320 = 750\\).  \n- Sarah raised \\(300\\).  \n- Maryam raised \\(300 + 400 = 700\\).  \n\nAdding them: \\(430 + 750 + 300 + 700 = 2180\\).  \n\nFinal Answer: 2180"
+        },
+        {
+          "answer": 2180.0,
+          "correct": false,
+          "complete": true,
+          "tokens": 204,
+          "at_cap": false,
+          "text": "The calculations are correct.  \n- Alexandra raised \\(430\\).  \n- Kim raised \\(430 + 320 = 750\\).  \n- Sarah raised \\(300\\).  \n- Maryam raised \\(300 + 400 = 700\\).  \n\nAdding them: \\(430 + 750 + 300 + 700 = 2180\\).  \n\nFinal Answer: 2180"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": 21.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, note the two groups of kittens:\n\n1. **Adopted kittens** \u2013 The sisters are already carrying 7 kittens that they adopted from the shelter.\n\n2. **New kittens from the house cats** \u2013  \n   - Patchy has had **thrice** the number of adopted kittens.  \n     \\[\n     \\text{Patchy\u2019s kittens} = 3 \\times 7 = 21\n     \\"
+        },
+        {
+          "answer": 40.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 323,
+          "at_cap": false,
+          "text": "The sisters already have 7 adopted kittens.  \nPatchy has had three times that many: \\(3 \\times 7 = 21\\) kittens.  \nTrixie has had 12 kittens.  \n\nTotal kittens from the house cats: \\(21 + 12 = 33\\).  \nAdd the 7 adopted kittens: \\(33 + 7 = 40\\).\n\nSo the Doubtfire family now has **40** kittens.  \n\nFinal Answer: 40"
+        },
+        {
+          "answer": 40.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 269,
+          "at_cap": false,
+          "text": "The sisters already have 7 adopted kittens.  \nPatchy has had three times that many: \\(3 \\times 7 = 21\\) kittens.  \nTrixie has had 12 kittens.  \n\nTotal kittens from the house cats: \\(21 + 12 = 33\\).  \nAdd the 7 adopted kittens: \\(33 + 7 = 40\\).\n\nThus the Doubtfire family now has **40** kittens.  \n\nFinal Answer: 40"
+        },
+        {
+          "answer": 40.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 265,
+          "at_cap": false,
+          "text": "The sisters already have 7 adopted kittens.  \nPatchy has had three times that many: \\(3 \\times 7 = 21\\) kittens.  \nTrixie has had 12 kittens.  \n\nTotal kittens from the house cats: \\(21 + 12 = 33\\).  \nAdd the 7 adopted kittens: \\(33 + 7 = 40\\).\n\nThus the Doubtfire family now has **40** kittens.  \n\nFinal Answer: 40"
+        }
+      ],
+      [
+        {
+          "answer": 105.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, find each student\u2019s points.\n\n1. **Adam**: 50 points (given).\n\n2. **Betty**: 30\u202f% more than Adam  \n   \\[\n   \\text{Betty} = 50 + 0.30 \\times 50 = 50 + 15 = 65 \\text{ points}.\n   \\]\n\n3. **Tom**: 30 points less than Betty  \n   \\[\n   \\text{Tom} = 65 - 30 = 35 \\text{ points}.\n   \\]\n\n4. **Marta**: 3 times as many points as Tom  \n   \\[\n   \\text{Marta} = 3 \\times 35 = 105 \\text{"
+        },
+        {
+          "answer": 145.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 348,
+          "at_cap": false,
+          "text": "The earlier calculation of each student\u2019s points was correct:\n\n- Adam: 50 points  \n- Betty: \\(50 + 0.30 \\times 50 = 65\\) points  \n- Tom: \\(65 - 30 = 35\\) points  \n- Marta: \\(3 \\times 35 = 105\\) points  \n\nAdding them gives the class total:\n\n\\[\n50 + 65 + 35 + 105 = 255 \\text{ points}.\n\\]\n\nThe trip requires a minimum of 400 points, so the class is short by\n\n\\[\n400 - 255 = 145 \\text{ points}.\n\\]\n\nThus the class is missing **145** points to reach the threshold.\n\nFinal Answer: 145"
+        },
+        {
+          "answer": 145.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 509,
+          "at_cap": false,
+          "text": "The calculations are correct:  \n- Adam = 50 points  \n- Betty = 50\u202f\u00d7\u202f1.30 = 65 points  \n- Tom = 65\u202f\u2013\u202f30 = 35 points  \n- Marta = 3\u202f\u00d7\u202f35 = 105 points  \n\nTotal = 50\u202f+\u202f65\u202f+\u202f35\u202f+\u202f105 = 255 points.  \nThe trip requires 400 points, so the class is short by 400\u202f\u2013\u202f255 = 145 points.  \n\nFinal Answer: 145"
+        },
+        {
+          "answer": 400.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The calculations are correct:  \n- Adam = 50 points  \n- Betty = 50\u202f\u00d7\u202f1.30 = 65 points  \n- Tom = 65\u202f\u2013\u202f30 = 35 points  \n- Marta = 3\u202f\u00d7\u202f35 = 105 points  \n\nTotal = 50\u202f+\u202f65\u202f+\u202f35\u202f+\u202f105 = 255 points.  \nThe trip requires 400 points"
+        }
+      ],
+      [
+        {
+          "answer": 25.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, let the daily amount Elvis saves in the first half of April be \\(x\\) dollars.  \nBecause he wants to save twice as much daily in the second half, the daily amount in the second half is \\(2x\\) dollars.\n\nApril has 30 days, so each half of the month contains 15 days.\n\nTotal savings for the month:\n\\[\n15x \\;(\\text{first half}) \\;+\\; 15(2x) \\;(\\text{second half}) = 15x + 30x = 45x.\n\\]\n\nHe wants this to equal his target of \\$1125:\n\\[\n45x = 1125 \\quad\\Longrightarrow\\quad x = \\frac{1125}{45} = 25.\n\\]\n\nThus the daily saving in the first half is \\$25, and in the second half it is twice that:\n\\"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 439,
+          "at_cap": false,
+          "text": "The reasoning is correct, but the final answer was not explicitly stated.  \nLet the daily amount in the first half be \\(x\\).  \nThen the daily amount in the second half is \\(2x\\).  \nWith 15 days in each half, the total savings are  \n\n\\[\n15x + 15(2x) = 45x.\n\\]\n\nSetting this equal to the target \\$1125 gives  \n\n\\[\n45x = 1125 \\;\\Longrightarrow\\; x = 25.\n\\]\n\nThus the daily amount in the second half is  \n\n\\[\n2x = 2 \\times 25 = 50.\n\\]\n\nSo Elvis must save **\\$50 per day** in the second half of April.\n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 327,
+          "at_cap": false,
+          "text": "The reasoning and arithmetic are correct.  \nLet the daily amount in the first half be \\(a\\).  \nThen the daily amount in the second half is \\(2a\\).  \nWith 15 days in each half, the total savings are  \n\n\\[\n15a + 15(2a) = 45a.\n\\]\n\nSetting this equal to the target \\$1125 gives  \n\n\\[\n45a = 1125 \\;\\Longrightarrow\\; a = 25.\n\\]\n\nThus the daily amount in the second half is  \n\n\\[\n2a = 2 \\times 25 = 50.\n\\]\n\nSo Elvis must save **\\$50 per day** in the second half of April.\n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 362,
+          "at_cap": false,
+          "text": "The reasoning and arithmetic are correct.  \nLet the daily amount in the first half be \\(a\\).  \nThen the daily amount in the second half is \\(2a\\).  \nWith 15 days in each half, the total savings are  \n\n\\[\n15a + 15(2a) = 45a.\n\\]\n\nSetting this equal to the target \\$1125 gives  \n\n\\[\n45a = 1125 \\;\\Longrightarrow\\; a = 25.\n\\]\n\nThus the daily amount in the second half is  \n\n\\[\n2a = 2 \\times 25 = 50.\n\\]\n\nSo Elvis must save **\\$50 per day** in the second half of April.\n\nFinal Answer: 50"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 10.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The problem states that Lee\u2019s time was 2\u202fseconds faster than Gerald\u2019s original time.  \nLet Gerald\u2019s original time be \\(G\\) seconds. Then\n\n\\[\n\\text{Lee\u2019s time} = G - 2.\n\\]\n\nWe\u2019re told Lee\u2019s current time is 38\u202fseconds, so\n\n\\[\nG - 2 = 38 \\quad\\Longrightarrow\\quad G = 40 \\text{ seconds}.\n\\]\n\nGerald\u2019s diet change improves his speed by 10\u202f%. A 10\u202f% increase in speed means his time decreases by 10\u202f% (time is inversely proportional to speed). Thus his"
+        },
+        {
+          "answer": 36.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 174,
+          "at_cap": false,
+          "text": "The reasoning is correct: Lee\u2019s time is 2\u202fseconds faster than Gerald\u2019s original time, so Gerald\u2019s original time is \\(38+2=40\\) seconds. A 10\u202f% increase in speed reduces the time by 10\u202f%, giving \\(40\\times0.90=36\\) seconds.  \nFinal Answer: 36"
+        }
+      ],
+      [
+        {
+          "answer": 1.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "First, determine the price of each type of toy.\n\n- One red car costs \\$4.  \n- One action figure costs \\$5.  \n- The doll costs as much as 3 action figures, so  \n  \\[\n  \\text{Doll price} = 3 \\times \\$5 = \\$15.\n  \\]\n\nNow calculate the total value of all the toys in the room.\n\n1. **Red cars**:  \n   \\(5 \\text{ cars} \\times \\$4 = \\$20\\)\n\n2. **Action figures**:  \n   \\(3 \\text{ figures} \\times \\$5 = \\$15\\)\n\n3. **Doll**:  \n   \\(1 \\text{ doll} \\times"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 444,
+          "at_cap": false,
+          "text": "The problem gives the following information:\n\n- 5 red cars  \n- 3 action figures  \n- 1 doll  \n\nPrices:\n\n- One red car costs \\$4.  \n- One action figure costs \\$5.  \n- The doll costs as much as 3 action figures, so  \n  \\[\n  \\text{Doll price} = 3 \\times \\$5 = \\$15.\n  \\]\n\nNow compute the total value of all the toys:\n\n1. **Red cars**:  \n   \\(5 \\text{ cars} \\times \\$4 = \\$20\\)\n\n2. **Action figures**:  \n   \\(3 \\text{ figures} \\times \\$5 = \\$15\\)\n\n3. **Doll**:  \n   \\(1 \\text{ doll} \\times \\$15 = \\$15\\)\n\nAdd them together:\n\\[\n\\$20 + \\$15 + \\$15 = \\$50.\n\\]\n\nSo all the toys together are worth **\\$50**.\n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 220,
+          "at_cap": false,
+          "text": "The reasoning and arithmetic are correct.  \n- 5 red cars \u00d7 \\$4 = \\$20  \n- 3 action figures \u00d7 \\$5 = \\$15  \n- Doll = 3 action figures = 3 \u00d7 \\$5 = \\$15  \n\nTotal = \\$20 + \\$15 + \\$15 = \\$50.  \n\nFinal Answer: 50"
+        },
+        {
+          "answer": 50.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 237,
+          "at_cap": false,
+          "text": "The calculations are correct:  \n- 5 red cars \u00d7 \\$4 = \\$20  \n- 3 action figures \u00d7 \\$5 = \\$15  \n- Doll = 3 action figures = 3 \u00d7 \\$5 = \\$15  \n\nAdding them gives \\$20 + \\$15 + \\$15 = \\$50.  \n\nFinal Answer: 50"
+        }
+      ],
+      [
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Randy starts with  \n- 9 oatmeal + 4 chocolate chip + 5 sugar = **18** cookies.\n\n1. **Snack** \u2013 eats 1 of each flavor:  \n   - Oatmeal: 9\u202f\u2192\u202f8  \n   - Chocolate: 4\u202f\u2192\u202f3  \n   - Sugar: 5\u202f\u2192\u202f4  \n   Total left: 8\u202f+\u202f3\u202f+\u202f4 = **15**.\n\n2. **Lunch** \u2013 eats 2 oatmeal:  \n   - Oatmeal: 8\u202f\u2192\u202f6  \n   Total left: 6\u202f+\u202f3\u202f+\u202f4 = **13**.\n\n3. **Gifts** \u2013 gives 2 sugar cookies:  \n   - Sugar: 4\u202f\u2192\u202f2  \n   Total left: 6\u202f+\u202f3\u202f+\u202f2 = **11**.\n\n4. **Dinner baking** \u2013 bakes 4 of each flavor:  \n   - Oatmeal: 6\u202f+\u202f4 = 10  \n   - Chocolate: 3\u202f+\u202f4 = 7  \n   - Sugar: 2\u202f+\u202f4 = 6  \n   Total now: 10\u202f+\u202f7\u202f+\u202f6 = **23**.\n\nFinal Answer: 23"
+        },
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 292,
+          "at_cap": false,
+          "text": "The calculations are correct.  \n- Start: 9\u202f+\u202f4\u202f+\u202f5\u202f=\u202f18 cookies.  \n- After the snack: 8\u202f+\u202f3\u202f+\u202f4\u202f=\u202f15.  \n- After lunch: 6\u202f+\u202f3\u202f+\u202f4\u202f=\u202f13.  \n- After giving away sugar: 6\u202f+\u202f3\u202f+\u202f2\u202f=\u202f11.  \n- After baking: 10\u202f+\u202f7\u202f+\u202f6\u202f=\u202f23 cookies.\n\nThus Randy has 23 cookies now.  \n\nFinal Answer: 23"
+        },
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 286,
+          "at_cap": false,
+          "text": "The reasoning and arithmetic are correct.  \n- Start: 9\u202f+\u202f4\u202f+\u202f5\u202f=\u202f18 cookies.  \n- After the snack: 8\u202f+\u202f3\u202f+\u202f4\u202f=\u202f15.  \n- After lunch: 6\u202f+\u202f3\u202f+\u202f4\u202f=\u202f13.  \n- After giving away sugar: 6\u202f+\u202f3\u202f+\u202f2\u202f=\u202f11.  \n- After baking: 10\u202f+\u202f7\u202f+\u202f6\u202f=\u202f23 cookies.\n\nThus Randy has 23 cookies now.  \n\nFinal Answer: 23"
+        },
+        {
+          "answer": 23.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 286,
+          "at_cap": false,
+          "text": "The calculations are correct.  \n- Start: 9\u202f+\u202f4\u202f+\u202f5\u202f=\u202f18 cookies.  \n- After the snack: 8\u202f+\u202f3\u202f+\u202f4\u202f=\u202f15.  \n- After lunch: 6\u202f+\u202f3\u202f+\u202f4\u202f=\u202f13.  \n- After giving away sugar: 6\u202f+\u202f3\u202f+\u202f2\u202f=\u202f11.  \n- After baking: 10\u202f+\u202f7\u202f+\u202f6\u202f=\u202f23 cookies.\n\nThus Randy has 23 cookies now.  \n\nFinal Answer: 23"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 3.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The problem states:\n\n- First set: 500 pieces  \n- Second set: \u201c3 times more pieces than the 500\u2011piece one.\u201d  \n  In common usage \u201c3 times more\u201d means 3 times as many, so \\(3"
+        },
+        {
+          "answer": 2125.0,
+          "correct": true,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The previous answer was incomplete and did not finish the calculation.  \nThe correct interpretation of the wording is:\n\n- First set: \\(500\\) pieces.  \n- Second set: \u201c3 times more pieces than the 500\u2011piece one\u201d is normally taken to mean 3 times as many, i.e. \\(3 \\times 500 = 1500\\) pieces.  \n- Third set: \u201c1/4 the number of pieces\u201d gives \\( \\frac{1}{4}\\times 500 = 125\\) pieces.\n\nAdding them together:\n\n\\[\n500 + 1500 + 125 = 2125.\n\\]\n\nSo"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": 4.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Aaron\u2019s speed is twice Vanessa\u2019s speed, and Vanessa ran twice the distance Aaron ran.  \nLet \\(v_V\\) be Vanessa\u2019s speed (miles per minute). Then Aaron\u2019s speed is \\(2v_V\\).\n\nVanessa ran 4 miles, so Aaron ran half that distance:\n\\[\n\\text{Aaron\u2019s distance"
+        },
+        {
+          "answer": 16.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The reasoning is correct.  \n- Let Vanessa\u2019s speed be \\(v\\) miles per minute.  \n- Aaron\u2019s speed is \\(2v\\).  \n- Vanessa ran 4 miles, and she ran twice as far as Aaron, so Aaron ran \\(2\\) miles.  \n- Aaron\u2019s time \\(= \\frac{2}{2v} = \\frac{1}{v}\\).  \n- Given Aaron\u2019s time is 16 minutes, \\(\\frac{1}{v}=16 \\Rightarrow v=\\frac{1}{16}\\) miles per minute.  \n- Vanessa\u2019s time \\("
+        },
+        {
+          "answer": 64.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 492,
+          "at_cap": false,
+          "text": "The reasoning is correct.  \n- Let Vanessa\u2019s speed be \\(v\\) miles per minute.  \n- Aaron\u2019s speed is \\(2v\\).  \n- Vanessa ran 4 miles, and she ran twice as far as Aaron, so Aaron ran \\(2\\) miles.  \n- Aaron\u2019s time \\(= \\frac{2}{2v} = \\frac{1}{v}\\).  \n- Given Aaron\u2019s time is 16 minutes, \\(\\frac{1}{v}=16 \\Rightarrow v=\\frac{1}{16}\\) miles per minute.  \n- Vanessa\u2019s time \\(= \\frac{4}{v}=4\\div\\frac{1}{16}=64\\) minutes.  \n\nFinal Answer: 64"
+        },
+        {
+          "answer": 1.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The reasoning is correct.  \n- Let Vanessa\u2019s speed be \\(v\\) miles per minute.  \n- Aaron\u2019s speed is \\(2v\\).  \n- Vanessa ran 4 miles, and she ran twice as far as Aaron, so Aaron ran \\(2\\) miles.  \n- Aaron\u2019s time \\(= \\frac{2}{2v} = \\frac{1}{v}\\).  \n- Given Aaron\u2019s time is 16 minutes, \\(\\frac{1}{v"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "Let  \n\n- \\(J\\) = maximum number of photographs Jamal\u2019s phone can hold  \n- \\(B\\) ="
+        },
+        {
+          "answer": 6.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 429,
+          "at_cap": false,
+          "text": "The reasoning is correct.  \n- Jamal\u2019s phone holds 1800 photos.  \n- \u201c6 times more\u201d means Jamal\u2019s capacity is 6\u202f\u00d7\u202fBrittany\u2019s capacity: \\(1800 = 6B \\Rightarrow B = 300\\).  \n- \u201c50 times more\u201d means Brittany\u2019s capacity is 50\u202f\u00d7\u202fthe number of ducks: \\(300 = 50D \\Rightarrow D = 6\\).  \n\nSo there are 6 ducks in the photograph.  \n\nFinal Answer: 6"
+        },
+        {
+          "answer": 6.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 507,
+          "at_cap": false,
+          "text": "The reasoning is correct.  \n- Jamal\u2019s phone holds 1800 photos.  \n- \u201c6 times more\u201d is interpreted as 6\u202f\u00d7\u202fBrittany\u2019s capacity: \\(1800 = 6B \\Rightarrow B = 300\\).  \n- \u201c50 times more\u201d means Brittany\u2019s capacity is 50\u202f\u00d7\u202fthe number of ducks: \\(300 = 50D \\Rightarrow D = 6\\).  \n\nSo there are 6 ducks in the photograph.  \n\nFinal Answer: 6"
+        },
+        {
+          "answer": 6.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 309,
+          "at_cap": false,
+          "text": "The reasoning is correct.  \n- Jamal\u2019s phone holds 1800 photos.  \n- \u201c6 times more\u201d is interpreted as 6\u202f\u00d7\u202fBrittany\u2019s capacity: \\(1800 = 6B \\Rightarrow B = 300\\).  \n- \u201c50 times more\u201d means Brittany\u2019s capacity is 50\u202f\u00d7\u202fthe number of ducks: \\(300 = 50D \\Rightarrow D = 6\\).  \n\nThus there are 6 ducks in the photograph.  \n\nFinal Answer: 6"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 20.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The reasoning is correct.  \n- Initially 50 cars.  \n- After the first break, 20 more arrive \u2192 50\u202f+\u202f20\u202f"
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The previous answer was incomplete \u2013 it stopped"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": 40.0,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": "The number of students starts at 10.  \nEach month\u2019s end the count doubles:\n\n- End of Jan: \\(10 \\times 2 = 20\\)  \n- End of Feb: \\(20 \\times 2 = 40\\)  \n- End of Mar"
+        },
+        {
+          "answer": 310.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 458,
+          "at_cap": false,
+          "text": "The number of students starts at 10.  \nEach month\u2019s end the count doubles:\n\n- End of Jan: \\(10 \\times 2 = 20\\)  \n- End of Feb: \\(20 \\times 2 = 40\\)  \n- End of Mar: \\(40 \\times 2 = 80\\)  \n- End of Apr: \\(80 \\times 2 = 160\\)  \n- End of May: \\(160 \\times 2 = 320\\)\n\nBy the end of May there are 320 students.  \nThe additional students beyond the original 10 are\n\n\\[\n320 - 10 = 310.\n\\]\n\nFinal Answer: 310"
+        },
+        {
+          "answer": 310.0,
+          "correct": true,
+          "complete": true,
+          "tokens": 267,
+          "at_cap": false,
+          "text": "The reasoning is correct. Starting with 10 students, the count doubles each month. After 5 doublings (end of May) the number is \\(10 \\times 2^5 = 320\\). The additional students beyond the original 10 are \\(320 - 10 = 310\\).  \n\nFinal Answer: 310"
+        }
+      ],
+      [
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        },
+        {
+          "answer": null,
+          "correct": false,
+          "complete": false,
+          "tokens": 512,
+          "at_cap": true,
+          "text": ""
+        }
+      ]
+    ]
+  },
+  "calls": 126
+}

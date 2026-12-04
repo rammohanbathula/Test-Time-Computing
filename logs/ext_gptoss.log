@@ -1,0 +1,21 @@
+model      : openai/gpt-oss-120b
+questions  : 100
+rounds     : K=4 already recorded, extending to K=16
+calls      : 1200
+
+  10/100 chains extended
+  20/100 chains extended
+  30/100 chains extended
+  40/100 chains extended
+  50/100 chains extended
+  60/100 chains extended
+  70/100 chains extended
+  80/100 chains extended
+  90/100 chains extended
+  100/100 chains extended
+
+written -> fixtures/sequential_ext_7287f26a1860f3184ed8eb076fa59e83.json
+  hard subset accuracy at K= 4: 11/17
+  hard subset accuracy at K= 8: 11/17
+  hard subset accuracy at K=12: 10/17
+  hard subset accuracy at K=16: 12/17
